@@ -53,6 +53,8 @@ msgid ""
 "soldiers transferred from your headquarters and warehouses on the first "
 "island."
 msgstr ""
+"‘섬들을 순례’는 아틀란티스 문화의 전통 대회입니다. 규칙은 간단합니다. 섬 하나에서 본부를 가지고 시작합니다. 첫 번째 섬의 끝에 "
+"성을 완성하면 두 번째 섬에 두 번째 본부가 주어지고, 첫 번째 섬의 본부와 창고에 있던 모든 물품과 일꾼, 군인이 그곳으로 옮겨집니다."
 
 #: ../../../../data/maps/MP_Scenarios/Island_Hopping.wmf/scripting/texts.lua:16
 msgid ""
@@ -62,13 +64,15 @@ msgid ""
 "again. You must build a castle at the center of the third island and hold it"
 " for 20 minutes to win the game."
 msgstr ""
+"두 번째 섬의 목표 지역에 성을 완성하면 세 번째 섬에 세 번째 본부가 주어지고, 이전 본부와 창고의 모든 물품과 일꾼, 군인이 다시 "
+"그곳으로 옮겨집니다. 게임에서 이기려면 세 번째 섬의 중앙에 성을 짓고 20분 동안 지켜야 합니다."
 
 #: ../../../../data/maps/MP_Scenarios/Island_Hopping.wmf/scripting/texts.lua:22
 msgid ""
 "Whenever you finish an island, you will get bonus wares, depending on how "
 "many players have finished the island before you. The earlier you finish, "
 "the fewer wares you will get. See below for the details."
-msgstr "섬 하나를 끝낼 때마다 얼마나 많은 선수들이 먼저 섬을 끝냈는지에 따라 보너스 상품을 받게 될 것입니다. 빨리 끝낼수록 더 적은 물품을 받게 될 것입니다. 자세한 내용은 아래를 참조하십시오."
+msgstr "섬 하나를 끝낼 때마다 얼마나 많은 플레이어들이 먼저 섬을 끝냈는지에 따라 보너스 상품을 받게 될 것입니다. 빨리 끝낼수록 더 적은 물품을 받게 될 것입니다. 자세한 내용은 아래를 참조하십시오."
 
 #: ../../../../data/maps/MP_Scenarios/Island_Hopping.wmf/scripting/texts.lua:25
 msgid ""

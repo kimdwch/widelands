@@ -670,7 +670,7 @@ msgid ""
 "In this case, Reebaude, I must inform you of the presence of an "
 "inhospitable, hostile tribe of Barbarians in the vicinity of this very "
 "outpost of the Empire."
-msgstr ""
+msgstr "그렇다면 리바우드여, 바로 이 제국 전초 기지 인근에 사납고 적대적인 야만인 부족이 있음을 알려 주어야겠소."
 
 #. TRANSLATORS: Murilius – Supply Murilius 5
 #: ../../../../data/campaigns/fri02.wmf/scripting/texts.lua:286
@@ -734,6 +734,8 @@ msgid ""
 "though you are, I do believe you will realize the truth of my words after "
 "some consideration."
 msgstr ""
+"이 지역에서 살 생각이라면 그 야만인들과 싸워야 할 것이오. 혼자보다는 제국과 함께 싸우는 편이 더 쉽다는 것쯤은 그대도 알지 않소? "
+"그리고 제국을 적으로 돌리고 싶지는 않을 것이오. 그대들이 비록 야만인이지만, 조금만 생각해 보면 내 말이 옳다는 걸 깨달으리라 믿소."
 
 #. TRANSLATORS: Reebaud – Supply Murilius 9
 #: ../../../../data/campaigns/fri02.wmf/scripting/texts.lua:317
@@ -849,6 +851,8 @@ msgid ""
 "this land with anyone, as sharing only leads to conflicts and battles, as we"
 " saw in our old home. We must defeat the Barbarians as well."
 msgstr ""
+"그가 말한 야만인 부족도 위협이다. 나는 이 땅을 누구와도 나누고 싶지 않다. 옛 고향에서 보았듯이, 나눔은 분쟁과 싸움만 낳을 "
+"뿐이다. 야만인들도 물리쳐야 한다."
 
 #: ../../../../data/campaigns/fri02.wmf/scripting/texts.lua:382
 msgid "The Empire is Grateful"
@@ -879,6 +883,8 @@ msgid ""
 "end of the mountains enclosing this outpost; you will find the Barbarians "
 "there – attack them! We will fend off attacks launched by the enemy."
 msgstr ""
+"이제 그대들이 야만인 정복을 돕는 것을 허락하겠소. 야만인들은 우리 북서쪽의 아늑한 골짜기에 살고 있소. 명하노니, 이 전초 기지를 "
+"둘러싼 산맥의 북쪽 끝을 따라 세력을 넓히시오. 그곳에 야만인들이 있을 것이니, 공격하시오! 적의 공격은 우리가 막아 내겠소."
 
 #: ../../../../data/campaigns/fri02.wmf/scripting/texts.lua:393
 msgid "The Reward For Your Service"

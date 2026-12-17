@@ -58,6 +58,8 @@ msgid ""
 "This game is Free and Open Source (FOSS), licensed under the GNU General "
 "Public License (GPL) V2.0 (or, at your option, any later version)."
 msgstr ""
+"이 게임은 자유 오픈 소스 소프트웨어(FOSS)이며, GNU 일반 공중 사용 허가서(GPL) 2.0판(또는 선택에 따라 그 이후의 모든 "
+"판)에 따라 배포됩니다."
 
 #: ../../../../data/txts/LICENSE.lua:18
 #, lua-format
@@ -175,7 +177,7 @@ msgid ""
 "Which version of Widelands you are running (i.e. either the build number or "
 "the revision number if you are running a development version or a daily "
 "build)."
-msgstr ""
+msgstr "실행 중인 Widelands의 버전(즉, 빌드 번호, 또는 개발 버전이나 일일 빌드를 실행 중이라면 리비전 번호)."
 
 #: ../../../../data/txts/README.lua:31
 msgid ""
@@ -388,6 +390,8 @@ msgid ""
 "all players, such as building a road or attacking an enemy. The filename "
 "will tell you the time you started the game."
 msgstr ""
+"Widelands는 플레이한 모든 게임을 .wry 확장자의 다시보기 파일로 기록합니다. 이 파일에는 처음 저장된 게임과, 땅길 건설이나 "
+"적 공격처럼 모든 플레이어가 내린 모든 명령이 들어 있습니다. 파일 이름으로 게임을 시작한 시간을 알 수 있습니다."
 
 #: ../../../../data/txts/help/common_helptexts.lua:31
 msgid ""
@@ -407,6 +411,9 @@ msgid ""
 "last tab \"Technical Information\" of this window to see where this "
 "directory is located on your computer."
 msgstr ""
+"다시보기는 게임 로직의 버그를 찾는 데 매우 유용한 도구이므로, 버그 보고서에 첨부하면 도움이 될 수 있습니다. 다시보기 파일은 "
+"Widelands 홈 디렉터리의 ‘replays’ 하위 디렉터리에 저장됩니다. 이 디렉터리가 컴퓨터의 어디에 있는지는 이 창의 마지막 "
+"탭인 \"기술 정보\"에서 확인할 수 있습니다."
 
 #. TRANSLATORS: The generic hotkey format
 #: ../../../../data/txts/help/common_helptexts.lua:40
@@ -443,7 +450,7 @@ msgstr "왼쪽에 당신을 포함한 모든 클라이언트 목록이 있습니
 msgid ""
 "The player with the color of the flag. If more than one client selected the "
 "same color, these share control over the player (‘shared kingdom mode’)."
-msgstr "깃발의 색깔을 가진 선수. 둘 이상의 클라이언트가 동일한 색상을 선택한 경우, 플레이어에 대한 제어권을 공유합니다 ( '공유된 왕국 모드')."
+msgstr "깃발의 색깔을 가진 플레이어. 둘 이상의 클라이언트가 동일한 색상을 선택한 경우, 플레이어에 대한 제어권을 공유합니다 ( '공유된 왕국 모드')."
 
 #: ../../../../data/txts/help/multiplayer_help.lua:14
 msgid ""
@@ -486,13 +493,13 @@ msgid ""
 "‘type’ button of a player. Hosting players can also set the initialization "
 "of each player (the set of buildings, wares and workers the player starts "
 "with) and the tribe and team for computer players."
-msgstr "뒤의 세 개는 선수의 ‘유형’ 버튼을 마우스 왼쪽 버튼으로 클릭해야만 호스팅 손님에서 설정할 수 있습니다. 방장 선수는 또한 각 선수(선수가 시작하는 건물들, 물품들, 일꾼들의 설정)와 컴퓨터 선수 부족 및 팀의 초기화를 설정할 수 있습니다."
+msgstr "뒤의 세 개는 플레이어의 ‘유형’ 버튼을 마우스 왼쪽 버튼으로 클릭해야만 호스팅 손님에서 설정할 수 있습니다. 방장 플레이어는 또한 각 플레이어(플레이어가 시작하는 건물들, 물품들, 일꾼들의 설정)와 컴퓨터 플레이어 부족 및 팀의 초기화를 설정할 수 있습니다."
 
 #: ../../../../data/txts/help/multiplayer_help.lua:23
 msgid ""
 "Every client connected to a player (who isn’t a spectator) can set the tribe"
 " and the team for that player."
-msgstr "(관객이 아닌) 선수와 연결된 모든 손님들은 해당 선수에 대한 부족과 팀을 설정할 수 있습니다."
+msgstr "(관객이 아닌) 플레이어와 연결된 모든 손님들은 해당 플레이어에 대한 부족과 팀을 설정할 수 있습니다."
 
 #: ../../../../data/txts/help/multiplayer_help.lua:25
 msgid "Map details"
@@ -504,7 +511,7 @@ msgid ""
 " side. A button next to the map name allows the host to change to a "
 "different map. Furthermore, the host is able to set a specific win "
 "condition, and finally can start the game as soon as all players are set up."
-msgstr "오른쪽에서 선택한 지도 또는 저장 게임에 대한 정보를 볼 수 있습니다. 지도 이름 옆에있는 버튼을 사용하면 방장이 다른 지도로 변경할 수 있습니다. 또한, 방장은 특정 우승 조건을 설정할 수 있으며, 마지막으로 모든 선수가 설정되는 즉시 놀이를 시작할 수 있습니다."
+msgstr "오른쪽에서 선택한 지도 또는 저장 게임에 대한 정보를 볼 수 있습니다. 지도 이름 옆에있는 버튼을 사용하면 방장이 다른 지도로 변경할 수 있습니다. 또한, 방장은 특정 우승 조건을 설정할 수 있으며, 마지막으로 모든 플레이어가 설정되는 즉시 게임을 시작할 수 있습니다."
 
 #: ../../../../data/txts/tips/amazons.lua:4
 msgid ""
@@ -551,7 +558,7 @@ msgstr "사금 캐기는 효율성과 신선도를 위해 가능한 한 가까�
 msgid ""
 "Wilderness keepers ensure fresh game for hunting and fish for fishing. Game "
 "is only released near trees uninhabited by sentries."
-msgstr ""
+msgstr "야생 지킴이는 사냥할 사냥감과 낚시할 물고기를 새로 풀어 줍니다. 사냥감은 초소가 자리 잡지 않은 나무 근처에서만 풀려납니다."
 
 #: ../../../../data/txts/tips/amazons.lua:36
 msgid ""
@@ -563,7 +570,7 @@ msgstr "희귀 나무 농장의 재고 수준은 희귀 나무 농장에 의해 
 msgid ""
 "Ropes are essential for ensuring sound buildings, sewing sturdy clothing, "
 "and lashing canoes together to form ships."
-msgstr ""
+msgstr "밧줄은 튼튼한 건물을 짓고, 질긴 옷을 꿰매고, 카누를 엮어 배를 만드는 데 꼭 필요합니다."
 
 #: ../../../../data/txts/tips/amazons.lua:43
 msgid ""
@@ -575,7 +582,7 @@ msgstr "정글 달인들은 정원 가꾸기 가게나 희귀한 나무 농장�
 msgid ""
 "Keep an eye on your fishers and build a fish breeder’s house to regenerate "
 "fish resources."
-msgstr ""
+msgstr "어부들을 잘 살펴보고, 물고기 자원을 되살리기 위해 물고기 키우는 이의 집을 지으십시오."
 
 #: ../../../../data/txts/tips/atlanteans.lua:8
 msgid ""
@@ -614,7 +621,7 @@ msgstr "대부분의 고급 건물들에는 숙련된 일꾼들 필요합니다.
 msgid ""
 "Widelands is creating an emergency save, so you can continue playing exactly"
 " where the game closed."
-msgstr ""
+msgstr "Widelands가 비상 저장을 하고 있으므로, 게임이 꺼진 바로 그 지점부터 계속 플레이할 수 있습니다."
 
 #. TRANSLATORS: %s = URL to the Widelands website
 #: ../../../../data/txts/tips/editor.lua:8
@@ -647,7 +654,7 @@ msgstr "쉬프트키를 계속 누르면 첫 번째 대체 도구가 켜집니�
 #: ../../../../data/txts/tips/editor.lua:24
 msgid ""
 "Holding down Ctrl switches the second alternative tool on (if it exists)."
-msgstr ""
+msgstr "Ctrl을 누르고 있으면 두 번째 대체 도구가 켜집니다(있는 경우)."
 
 #: ../../../../data/txts/tips/editor.lua:28
 msgid ""
@@ -793,6 +800,8 @@ msgid ""
 "or ships. The supplies and demands of buildings are handled in their "
 "economy. A player can have more than one economy."
 msgstr ""
+"경제는 땅길, 연락선, 배로 연결된 모든 건물과 깃발로 이루어집니다. 건물의 공급과 수요는 그 건물이 속한 경제 안에서 처리됩니다. 한 "
+"플레이어가 경제를 둘 이상 가질 수 있습니다."
 
 #: ../../../../data/txts/tips/general_game.lua:69
 msgid ""
@@ -800,6 +809,8 @@ msgid ""
 "means of transportation. This is why the Configure Economy menu can only be "
 "accessed from flags and warehouses, not the player’s main menu."
 msgstr ""
+"깃발들이 어떤 운송 수단으로도 연결되지 않으면 경제가 둘 이상일 수 있습니다. 그래서 ‘경제 구성’ 메뉴는 플레이어의 주 메뉴가 아니라 "
+"깃발과 창고에서만 열 수 있습니다."
 
 #: ../../../../data/txts/tips/general_game.lua:73
 msgid ""
@@ -812,6 +823,7 @@ msgid ""
 "Zoom in/out with the mouse wheel or %1%/%2%. Press %3%/%4% for "
 "maximum/minimum zoom level. Press %5% to reset the zoom."
 msgstr ""
+"마우스 휠이나 %1%/%2%로 확대/축소합니다. %3%/%4%를 누르면 최대/최소 배율이 됩니다. %5%를 누르면 배율이 초기화됩니다."
 
 #: ../../../../data/txts/tips/general_game.lua:86
 msgid ""
@@ -823,7 +835,7 @@ msgstr "‘%1$s’ 키와 ‘%2$s’ 키를 사용하여 최근에 방문한 위
 msgid ""
 "Speed up or slow down the game with %1%/%2%. Use %3%/%4% for rapid change; "
 "%5%/%6% will adjust speed smoothly."
-msgstr "%1%/%2%키로 놀이 속도를 빠르게하거나 늦춥니다. %3%/%4% 키로 빠르게 바꿀 수 있고, %5%/%6%키로 속도를 부드럽게 조정합니다."
+msgstr "%1%/%2%키로 게임 속도를 빠르게하거나 늦춥니다. %3%/%4% 키로 빠르게 바꿀 수 있고, %5%/%6%키로 속도를 부드럽게 조정합니다."
 
 #: ../../../../data/txts/tips/general_game.lua:100
 msgctxt "hotkey"
@@ -852,6 +864,8 @@ msgid ""
 "menu. For example, moving the map view can be much more comfortable by "
 "scrolling instead of dragging with the right mouse button."
 msgstr ""
+"터치패드가 있는 노트북으로 플레이한다면, ‘옵션’ → ‘키보드 및 마우스 동작 편집’ 메뉴에서 터치패드 스크롤에 기능을 지정할 수 "
+"있습니다. 예를 들어 지도 화면을 오른쪽 마우스 버튼으로 끄는 대신 스크롤로 움직이면 훨씬 편할 수 있습니다."
 
 #: ../../../../data/txts/tips/general_game.lua:108
 msgid ""
@@ -865,7 +879,7 @@ msgstr "건물이 파괴되면, 일꾼들은 땅길 근처의 연결된 창고�
 msgid ""
 "Trading can help your economy and strengthen relationships between players. "
 "Learn the basics in the tutorial ‘Economy and Trading’."
-msgstr ""
+msgstr "거래는 경제에 도움이 되고 플레이어 사이의 관계를 돈독하게 해 줍니다. ‘경제와 교역’ 자습서에서 기초를 배워 보십시오."
 
 #: ../../../../data/txts/tips/multiplayer.lua:4
 msgid ""
@@ -889,7 +903,7 @@ msgstr "채팅 메시지가 시작될 때 '@name'을 사용하여 한 명에게�
 msgid ""
 "If the game should crash, don’t worry! The game will be saved automatically "
 "so that you can reload it afterwards."
-msgstr "만약 놀이가 중단되어도, 걱정하지 마십시오! 놀이는 자동으로 저장되므로 나중에 다시 불러올 수 있습니다."
+msgstr "만약 게임이 중단되어도, 걱정하지 마십시오! 게임은 자동으로 저장되므로 나중에 다시 불러올 수 있습니다."
 
 #. TRANSLATORS: %s = URL to the Widelands website
 #: ../../../../data/txts/tips/singleplayer.lua:7
@@ -897,4 +911,4 @@ msgstr "만약 놀이가 중단되어도, 걱정하지 마십시오! 놀이는 �
 msgid ""
 "Are the computer players too boring? Visit our website at %s and meet other "
 "players to play online."
-msgstr ""
+msgstr "컴퓨터 플레이어가 너무 지루한가요? 웹사이트 %s에 방문해 다른 플레이어를 만나 온라인으로 플레이해 보십시오."

@@ -84,6 +84,8 @@ msgid ""
 "built in a foreign style. It’s quite obvious that this is not Barbarian "
 "craft."
 msgstr ""
+"신들이시여! 우리 정찰병 하나가 옛 고원 한가운데에서 웅장한 성을 발견했습니다. 꽤 오래된 성 같은데, 이국적인 양식으로 지어진 "
+"듯합니다. 야만인의 솜씨가 아닌 것은 분명합니다."
 
 #: ../../../../data/maps/SP_Scenarios/The_Green_Plateau.wmf/scripting/texts.lua:72
 msgid ""

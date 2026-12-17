@@ -210,6 +210,9 @@ msgid ""
 " and his tremendous skill in battle are unmatched in all parts of the known "
 "world. If anyone can stand up to Atterdag, it must be him."
 msgstr ""
+"그리고 지금 내가 찾아가는 것이 바로 그런 힘이다. 리바우드, 한때 나와 친구가 된 작지만 강한 프리지아 공동체의 족장이다. 그의 "
+"오만한 자존심과 엄청난 전투 실력은 알려진 세상 어디에도 견줄 자가 없다. 아테르다그에게 맞설 수 있는 자가 있다면, 그건 바로 그일 "
+"것이다."
 
 #. TRANSLATORS: Claus Lembeck – Introduction 6
 #: ../../../../data/campaigns/fri03.wmf/scripting/texts.lua:121
@@ -692,7 +695,7 @@ msgstr ""
 #: ../../../../data/campaigns/fri03.wmf/scripting/texts.lua:321
 #: ../../../../data/campaigns/fri03.wmf/scripting/texts.lua:329
 msgid "Stuck"
-msgstr ""
+msgstr "발이 묶이다"
 
 #. TRANSLATORS: M. C. Iniucundus – lost
 #: ../../../../data/campaigns/fri03.wmf/scripting/texts.lua:323
@@ -703,6 +706,9 @@ msgid ""
 "remain on this island for such a long time that you will never accomplish "
 "the objective of your futile journey. Despair in your triumph!"
 msgstr ""
+"그대의 어리석음이 우리를 어디로 이끌었는지 보시오. 폭풍이 몰아쳤는데 그대가 우리 항구를 불태워 버린 탓에 우리 모두 여기 갇혀 "
+"버렸소. 신들은 공정하시오. 그대가 싸움에서는 우리보다 강해 보일지 모르나, 신들은 그대를 이 섬에 오랫동안 묶어 두어 그 헛된 여정의 "
+"목적을 결코 이루지 못하게 하실 것이오. 승리 속에서 절망하시오!"
 
 #. TRANSLATORS: Claus Lembeck – lost
 #: ../../../../data/campaigns/fri03.wmf/scripting/texts.lua:331
@@ -710,6 +716,7 @@ msgid ""
 "This is a disaster! We have reached another shore, but another tribe has "
 "already settled there. They won’t allow us to land on their coast."
 msgstr ""
+"이건 재앙이야! 다른 해안에 닿았지만 이미 다른 부족이 자리를 잡고 있어. 그들은 우리가 해안에 상륙하는 걸 허락하지 않을 거야."
 
 #. TRANSLATORS: Claus Lembeck – lost
 #: ../../../../data/campaigns/fri03.wmf/scripting/texts.lua:334
@@ -717,6 +724,8 @@ msgid ""
 "We were too slow. We dawdled and dallied and this is the result. There is no"
 " way forward. None of us will ever see our home again!"
 msgstr ""
+"우리가 너무 느렸습니다. 꾸물대며 시간을 허비한 결과가 이것입니다. 더는 나아갈 길이 없습니다. 우리 중 누구도 다시는 고향을 보지 "
+"못할 것입니다!"
 
 #. TRANSLATORS: This is a building name used in lists of buildings
 #: ../../../../data/campaigns/fri03.wmf/scripting/tribes/empire_port_large/init.lua:8

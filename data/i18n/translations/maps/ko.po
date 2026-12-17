@@ -32,13 +32,13 @@ msgstr "아틀란티스에 가까운 신비로운 섬에 상륙한 후에, 남�
 
 #: ../../../../data/campaigns/atl02.wmf/elemental:8
 msgid "Struggling For a New Home Again"
-msgstr ""
+msgstr "다시 새 보금자리를 찾아서"
 
 #: ../../../../data/campaigns/atl02.wmf/elemental:10
 msgid ""
 "After the quick escape from the drowning island, the Atlanteans around "
 "Jundlina are faced with new challenges."
-msgstr ""
+msgstr "가라앉는 섬에서 급히 탈출한 준드리나와 아틀란티스인들은 새로운 시련에 맞닥뜨립니다."
 
 #: ../../../../data/campaigns/bar01.wmf/elemental:8
 msgid "A Place to Call Home"
@@ -213,6 +213,9 @@ msgid ""
 "destroys it. Only with a lot of luck he manages to beach his damaged ship on"
 " an unknown desert strand and save his people. For now."
 msgstr ""
+"야만인들과의 중요한 전투에서 패배해 제국 영토의 상당 부분을 잃은 뒤, 루티우스는 새 삶을 시작하기 위해 프레밀을 떠납니다. 하지만 "
+"운명은 그의 배를 거센 폭풍 속으로 몰아넣고, 배는 거의 부서질 지경에 이릅니다. 그는 천운으로 망가진 배를 낯선 사막 해안에 대어 "
+"백성들을 구해 냅니다. 적어도 지금은 말이죠."
 
 #: ../../../../data/campaigns/emp02.wmf/elemental:9
 msgid "An Outpost for Exile"
@@ -246,6 +249,8 @@ msgid ""
 "shambles. Resolving the bottlenecks in the economy will be of utmost "
 "importance to reinstate the glory of the Empire."
 msgstr ""
+"고향으로 돌아온 루티우스와 선원들 앞에는 엉망이 된 경제가 기다리고 있습니다. 제국의 영광을 되찾으려면 경제의 병목을 해소하는 것이 "
+"무엇보다 중요합니다."
 
 #: ../../../../data/campaigns/fri01.wmf/elemental:8
 msgid "The Great Stormflood"
@@ -289,17 +294,17 @@ msgstr "리바우드와 그의 부족은 북쪽에서 행복하게 살고 있습
 
 #: ../../../../data/campaigns/fri04.wmf/elemental:8
 msgid "Two Friends Reunited"
-msgstr ""
+msgstr "다시 만난 두 친구"
 
 #: ../../../../data/campaigns/fri04.wmf/elemental:10
 msgid ""
 "Claus and Henneke Lembeck have reached the North at last. But will they be "
 "able to convince Reebaud to send them aid?"
-msgstr ""
+msgstr "클라우스와 헨네케 렘벡는 마침내 북쪽에 도착했습니다. 하지만 과연 리바우드를 설득해 도움을 받아낼 수 있을까요?"
 
 #: ../../../../data/campaigns/fri05.wmf/elemental:8
 msgid "Reconquest"
-msgstr ""
+msgstr "재정복"
 
 #: ../../../../data/campaigns/fri05.wmf/elemental:10
 msgid ""
@@ -307,6 +312,8 @@ msgid ""
 "for battle against the invaders. They must gather allies and plan their "
 "strategy, but the foe is never far away…"
 msgstr ""
+"마침내 북프리슬란트로 돌아온 클라우스, 헨네케, 리바우드는 침략자들과의 전투를 준비합니다. 동맹을 모으고 전략을 세워야 하지만, 적은 "
+"언제나 가까이에 있습니다…"
 
 #: ../../../../data/campaigns/tutorial01_basic_control.wmf/elemental:8
 msgid "Basic Control"
@@ -341,7 +348,7 @@ msgstr "이 자습서에서는, 배와 항구를 어떻게 다루는지, 나루�
 
 #: ../../../../data/campaigns/tutorial04_economy.wmf/elemental:8
 msgid "Economy and Trading"
-msgstr ""
+msgstr "경제와 교역"
 
 #: ../../../../data/campaigns/tutorial04_economy.wmf/elemental:10
 msgid ""
@@ -349,10 +356,12 @@ msgid ""
 "your economy, and how to trade with other players. Recommended for players "
 "with some experience."
 msgstr ""
+"이 자습서에서는 와이드랜드에서 경제를 조정하는 데 쓸 수 있는 옵션과 다른 플레이어와 교역하는 방법을 배웁니다. 어느 정도 경험이 있는 "
+"플레이어에게 권장합니다."
 
 #: ../../../../data/maps/Accurate_Europe_v1.2.wmf/elemental:8
 msgid "Accurate Europe 1.2"
-msgstr ""
+msgstr "정밀한 유럽 1.2"
 
 #: ../../../../data/maps/Accurate_Europe_v1.2.wmf/elemental:10
 msgid ""
@@ -365,6 +374,11 @@ msgid ""
 "Russian Empire, Carthage – MEDIUM: French Empire, British Empire, Spain, "
 "German Empire, Roman Empire – HARD: Egypt, Poland, Greece"
 msgstr ""
+"경고: 이 지도는 실험적인 미리보기 버전입니다. 이 지도가 대체하는 유로파 1.2보다 여러 면에서 낫지만, 아직 버그가 있을 수 "
+"있습니다. 또한 매우 큰 지도에 플레이어 위치도 일반적인 권장치보다 많아 높은 하드웨어 사양이 필요합니다.  —  역사 속 제국들을 "
+"롤플레이하기 위한 지도입니다. – 이 유럽 지도는 와이드랜드에서 현실적으로 가능한 한 정확하게 만드는 것을 목표로 합니다. – 쉬움: "
+"오스만 제국, 스웨덴, 러시아 제국, 카르타고 – 보통: 프랑스 제국, 대영 제국, 스페인, 독일 제국, 로마 제국 – 어려움: "
+"이집트, 폴란드, 그리스"
 
 #: ../../../../data/maps/Accurate_Europe_v1.2.wmf/elemental:11
 msgid ""
@@ -372,14 +386,16 @@ msgid ""
 "their own challenges, but are relatively balanced to be playable: – British "
 "Empire: create sustainable colonies – Russian Empire: Very large distances …"
 msgstr ""
+"넓은 강은 배로 다닐 수 있어 “교역망”을 만들 수 있습니다. 플레이어마다 저마다의 과제가 있지만, 플레이할 만하도록 비교적 균형이 "
+"맞춰져 있습니다. – 대영 제국: 지속 가능한 식민지 건설 – 러시아 제국: 매우 먼 거리 …"
 
 #: ../../../../data/maps/Amoebae.wmf/elemental:8
 msgid "Amoebae"
-msgstr ""
+msgstr "아메바"
 
 #: ../../../../data/maps/Amoebae.wmf/elemental:10
 msgid "You are an Amoeba, expand and conquer all other Amoebae …"
-msgstr ""
+msgstr "당신은 아메바입니다. 세력을 넓혀 다른 모든 아메바를 정복하십시오…"
 
 #: ../../../../data/maps/Amoebae.wmf/elemental:11
 msgid ""
@@ -388,6 +404,9 @@ msgid ""
 "the difficulty by playing against different AI teams. Although some players "
 "have more space in the beginning, the map is well balanced."
 msgstr ""
+"사방이 적으로 둘러싸여 있다는 점에 유의하십시오. 쉽게 플레이하려면 외교를 끄고, 더 도전적으로 플레이하려면 켜십시오. 또한 서로 다른 "
+"인공지능 팀을 상대로 플레이해 난이도를 정할 수 있습니다. 시작할 때 일부 플레이어가 더 넓은 공간을 갖지만, 지도의 균형은 잘 맞춰져 "
+"있습니다."
 
 #: ../../../../data/maps/Archipelago_Sea.wmf/elemental:8
 msgid "Archipelago Sea"
@@ -421,7 +440,7 @@ msgstr "pbuczny@gmail.com – Nordfriese 에 의해 편집됨"
 
 #: ../../../../data/maps/Astoria_2.R.wmf/elemental:10
 msgid "Long, economic play in beautiful land. Try every player!"
-msgstr "아름다운 땅에서 오랫동안 경제 놀이를 했습니다. 모든 선수를 시도해보십시오!"
+msgstr "아름다운 땅에서 오랫동안 경제 게임을 했습니다. 모든 플레이어를 시도해보십시오!"
 
 #: ../../../../data/maps/Atoll.wmf/elemental:8
 msgid "Atoll"
@@ -525,7 +544,7 @@ msgstr "그 산에는 평평한 땅이 풍부합니다. 불행히도, 그것의 
 
 #: ../../../../data/maps/Egyptian_Mandala_v1.2.wmf/elemental:8
 msgid "Egyptian Mandala v1.2"
-msgstr ""
+msgstr "이집트 만다라 v1.2"
 
 #: ../../../../data/maps/Egyptian_Mandala_v1.2.wmf/elemental:10
 msgid ""
@@ -534,6 +553,8 @@ msgid ""
 "as you were told earlier. You should expect fierce opposition. Expand your "
 "base and be the first to reach the ring of power."
 msgstr ""
+"그들은 이 섬으로 떠날 때 준비할 시간조차 거의 없었습니다. 그런데 탐험가들의 말에 따르면, 앞서 들었던 것처럼 일이 쉽게 풀리지는 "
+"않을 것이라고 합니다. 거센 저항을 각오하십시오. 기지를 넓혀 누구보다 먼저 힘의 고리에 도달하십시오."
 
 #: ../../../../data/maps/Escher_Goose_Fish.wmf/elemental:8
 msgid "Escher_Goose_Fish"
@@ -541,7 +562,7 @@ msgstr "미끼_거위_물고기"
 
 #: ../../../../data/maps/Escher_Goose_Fish.wmf/elemental:10
 msgid "Equal starting conditions for three players."
-msgstr "3 명의 선수가 출발 조건이 같습니다."
+msgstr "3 명의 플레이어가 출발 조건이 같습니다."
 
 #: ../../../../data/maps/Escher_Goose_Fish.wmf/elemental:11
 msgid "v0.2"
@@ -562,7 +583,7 @@ msgid ""
 "This is a somewhat technical map, and it is best suited for two or three "
 "human players. Coal is hard to find – consider making some. There is gold "
 "near the starting point – do you see it?"
-msgstr "다소 기술적인 지도이며 2~3 명의 인간 선수에게 가장 적합합니다. 석탄은 찾기 어려울 것입니다. 출발점 인근에는 금이 있습니다. 당신은 그것을 보았습니까?"
+msgstr "다소 기술적인 지도이며 2~3 명의 인간 플레이어에게 가장 적합합니다. 석탄은 찾기 어려울 것입니다. 출발점 인근에는 금이 있습니다. 당신은 그것을 보았습니까?"
 
 #: ../../../../data/maps/Finnish_Lakes.wmf/elemental:8
 msgid "Finnish Lakes"
@@ -578,7 +599,7 @@ msgstr "이것은 아름다운 호수, 강, 고대 숲과 산이 있는 핀란�
 msgid ""
 "Yellow player has a much easier starting position than the other two; this "
 "map is suited for 1v2."
-msgstr "노란색 선수는 다른 두 선수보다 훨씬 쉽고 유리한 시작 위치를 가집니다. 이 지도는 1대2에 적합합니다."
+msgstr "노란색 플레이어는 다른 두 플레이어보다 훨씬 쉽고 유리한 시작 위치를 가집니다. 이 지도는 1대2에 적합합니다."
 
 #: ../../../../data/maps/Firegames.wmf/elemental:8
 msgid "Firegames"
@@ -594,13 +615,13 @@ msgstr "이것은 신들의 시험인가 다른 누군가의 사악한 계획인
 
 #: ../../../../data/maps/Forest_Valley_v2.wmf/elemental:8
 msgid "Forest Valley v2.0"
-msgstr ""
+msgstr "숲 계곡 v2.0"
 
 #: ../../../../data/maps/Forest_Valley_v2.wmf/elemental:10
 msgid ""
 "A river valley surrounded by mountains with lots of resources except coal. "
 "Plenty of flat building space."
-msgstr ""
+msgstr "산으로 둘러싸인 강 계곡으로, 석탄을 제외한 자원이 풍부합니다. 건물을 지을 평지도 넉넉합니다."
 
 #: ../../../../data/maps/Four_Castles.wmf/elemental:8
 msgid "Four Castles"
@@ -818,7 +839,7 @@ msgid ""
 " of iron to kickstart your economy), so you have to rely on the 5% "
 "production of an empty mine. And you’re still 1 vs 6 (though of course you "
 "can remove some AI players to make it a bit easier). Good luck!"
-msgstr "이 지도는 인공지능과의 1 대 6이 너무 쉽다고 생각하는 매우 숙련된 선수들을 위한 혼자 도전용으로 만들어졌습니다. 파랑색 선수는 금속이 없으므로 (경제를 시작하기 위해 약간의 철분 제외하고는) 당신은 빈 광산의 5% 생산량에 의존해야합니다. 그리고 여전히 1 대 6입니다 (물론 인공지능 선수를 제거하여 조금 더 쉽게 만들 수는 있지만). 행운을 빕니다!"
+msgstr "이 지도는 인공지능과의 1 대 6이 너무 쉽다고 생각하는 매우 숙련된 플레이어들을 위한 혼자 도전용으로 만들어졌습니다. 파랑색 플레이어는 금속이 없으므로 (경제를 시작하기 위해 약간의 철분 제외하고는) 당신은 빈 광산의 5% 생산량에 의존해야합니다. 그리고 여전히 1 대 6입니다 (물론 인공지능 플레이어를 제거하여 조금 더 쉽게 만들 수는 있지만). 행운을 빕니다!"
 
 #: ../../../../data/maps/Rendez-Vous.wmf/elemental:8
 msgid "Rendez-Vous"
@@ -848,7 +869,7 @@ msgid ""
 "building a single ship, players are advised to make ports and shipyards a "
 "priority – expeditions are universally useful and are often the fastest way "
 "to gold deposits."
-msgstr "각 플레이어는 확장에 있어 서로 다른 장애물을 가지고 있고 항상 그것을 극복 할 수있는 방법에는 여러 가지가 있습니다. 인공 지능은 하나의 배를 건설하지 않고서도 여기에서 패배 할 수 있지만, 선수들은 항구와 조선소를 최우선 순위로 삼는 것이 좋습니다 - 원정대는 보편적으로 유용하며 종종 금광상으로 가는 가장 빠른 길입니다."
+msgstr "각 플레이어는 확장에 있어 서로 다른 장애물을 가지고 있고 항상 그것을 극복 할 수있는 방법에는 여러 가지가 있습니다. 인공 지능은 하나의 배를 건설하지 않고서도 여기에서 패배 할 수 있지만, 플레이어들은 항구와 조선소를 최우선 순위로 삼는 것이 좋습니다 - 원정대는 보편적으로 유용하며 종종 금광상으로 가는 가장 빠른 길입니다."
 
 #: ../../../../data/maps/Riverlands.wmf/elemental:8
 msgid "Riverlands"
@@ -862,7 +883,7 @@ msgstr "다양한 풍경들로 가득한 신비한 땅들, 한줌의 큰 강이 
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/elemental:8
 msgid "Along The River"
-msgstr ""
+msgstr "강을 따라"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/elemental:10
 msgid ""
@@ -874,6 +895,9 @@ msgid ""
 "emerging, and you should heed the words of your wise advisors, or fade into "
 "oblivion like the others."
 msgstr ""
+"겨울이면 해를 보기 어렵고, 봄이면 홍수가 지난날의 흔적을 모조리 쓸어 가는 땅입니다. 주민들 사이에는 기묘한 긴장이 자라났고, 많은 "
+"이기적인 지배자들이 이 혼란을 틈타 이득을 챙겼습니다. 미신에 사로잡힌 백성들은 더 잘 무장한 군대의 성장을 막지 못하는 듯합니다. "
+"험난한 시대가 다가오고 있으니, 현명한 조언자들의 말에 귀를 기울이십시오. 그렇지 않으면 다른 이들처럼 망각 속으로 사라질 것입니다."
 
 #: ../../../../data/maps/SP_Scenarios/The_Green_Plateau.wmf/elemental:8
 msgid "The Green Plateau"
@@ -921,7 +945,7 @@ msgstr "심지어 오래된 늪에 살고 있는 옛 전쟁 수도자들이 섬 
 
 #: ../../../../data/maps/Tasmanian_Black_War.wmf/elemental:8
 msgid "Tasmanian Black War"
-msgstr ""
+msgstr "태즈메이니아 검은 전쟁"
 
 #: ../../../../data/maps/Tasmanian_Black_War.wmf/elemental:10
 msgid ""
@@ -935,6 +959,11 @@ msgid ""
 "ratio between Europeans and Aboriginals was around one against ten, but this"
 " time they’re armed to the teeth for a rematch."
 msgstr ""
+"어서 오십시오, 침입자여! 당신은 1800년대 초 반디먼즈 랜드(훗날 태즈메이니아로 알려진 땅)에 정착한 유럽 정복자와 같습니다. "
+"1828년부터 1832년 사이에 ‘검은 전쟁’이라 불리는 전쟁이 있었고, 이 전쟁에서 대영 제국은 반디먼즈 랜드의 원주민을 거의 "
+"전멸시켰습니다. – 이 지도는 흩어진 대영 제국을 재현하지만 아무런 이점도 없습니다. 오히려 큰 불리함을 안고 있어 태즈메이니아를 "
+"정복하기가 무척 어려울 것입니다. 역사 속 검은 전쟁에서 유럽인과 원주민의 비율은 대략 1 대 10이었지만, 이번에는 원주민들이 복수를 "
+"위해 완전 무장을 하고 있습니다."
 
 #: ../../../../data/maps/Tasmanian_Black_War.wmf/elemental:11
 msgid ""
@@ -948,6 +977,11 @@ msgid ""
 "and competing for the best harbor places on the Tasmanian coast, so you’ve "
 "been warned!"
 msgstr ""
+"이 지도는 혼자서 파란색 플레이어의 시작 위치에서 제국으로 플레이하도록 만들어졌습니다. 경쟁 부족으로는 야만인들과 아마존인을 "
+"고르십시오. 도전을 원한다면 그들을 모두 같은 편에 두고 외교를 끄십시오. 또는 모든 플레이어가 서로 싸우도록 하고 승리 조건을 영토 "
+"시간으로 정해도 됩니다. 이 지도는 짧은 게임에는 맞지 않으며, 한 판에 열 시간 넘게 걸릴 수 있습니다. 이 지도에서 인공지능은 매우 "
+"강합니다. 컴퓨터 플레이어 중 하나는 항해를 시작해 태즈메이니아 해안의 좋은 항구 자리를 두고 경쟁할 가능성이 높으니, 미리 경고해 "
+"둡니다!"
 
 #: ../../../../data/maps/The_Big_Lake.wmf/elemental:8
 msgid "The Big Lake"
@@ -980,11 +1014,11 @@ msgid ""
 "constructors. Nobody knows why they (have) disappeared. Nobody knows why. "
 "People say that now nothing is blocking the road to wealth. But many will "
 "die pulled apart by wolves, engulfed by swamp… encircled by hostile tribes."
-msgstr "어떤이들은 눈앞이 안 보일 정도의 먼 북쪽 땅은 가장 용감한 정착민들과 용사중의 용사들 조차도 쫓아버렸다고 말합니다. 습지와 언덕을 가로 지르는 크고 약탈적인 놀이로 가득 찬 크고 오래된 숲은 수수께끼에 싸여있었습니다. 가까스로 돌아올 수 있었던 사람들은 황무지의 어딘가에 있는 웅장한 산맥에서 나온 조각과 금으로 장식된 엄청난 건물을 언급했습니다. 일부 부서지기 쉬운 폐허만이 이런 좋은 시절의 잔재를 남겨둔 수십년 후, 이곳은 이끼와 나무로 뒤덮였습니다. 그것들의 모양은 고대 건축가의 장인 정신에 대한 생각만을 줍니다. 그들이 왜 사라졌는지는 아무도 모른다. 아무도… 사람들은 이제 부자로 가는 길을 가로 막고 있는것은 아무것도 없다고 말합니다. 하지만 많은 사람들이 늪으로 둘러쌓인… 늑대에 의해 갈갈히 찣겨져 죽을것입니다. 적대적인 부족들에게 둘러 쌓인체. (번역확인??)"
+msgstr "어떤이들은 눈앞이 안 보일 정도의 먼 북쪽 땅은 가장 용감한 정착민들과 용사중의 용사들 조차도 쫓아버렸다고 말합니다. 습지와 언덕을 가로 지르는 크고 약탈적인 게임으로 가득 찬 크고 오래된 숲은 수수께끼에 싸여있었습니다. 가까스로 돌아올 수 있었던 사람들은 황무지의 어딘가에 있는 웅장한 산맥에서 나온 조각과 금으로 장식된 엄청난 건물을 언급했습니다. 일부 부서지기 쉬운 폐허만이 이런 좋은 시절의 잔재를 남겨둔 수십년 후, 이곳은 이끼와 나무로 뒤덮였습니다. 그것들의 모양은 고대 건축가의 장인 정신에 대한 생각만을 줍니다. 그들이 왜 사라졌는지는 아무도 모른다. 아무도… 사람들은 이제 부자로 가는 길을 가로 막고 있는것은 아무것도 없다고 말합니다. 하지만 많은 사람들이 늪으로 둘러쌓인… 늑대에 의해 갈갈히 찣겨져 죽을것입니다. 적대적인 부족들에게 둘러 쌓인체. (번역확인??)"
 
 #: ../../../../data/maps/The_Islands_of_the_Eight_Tribes.wmf/elemental:8
 msgid "The Islands of the Eight Tribes"
-msgstr ""
+msgstr "여덟 부족의 섬"
 
 #: ../../../../data/maps/The_Islands_of_the_Eight_Tribes.wmf/elemental:10
 msgid ""
@@ -993,6 +1027,8 @@ msgid ""
 "this is not necessary to defeat other players. If you want to delay the "
 "fighting, you can turn off the last four players."
 msgstr ""
+"이 지도는 긴 게임을 위해 만들어졌습니다! 여덟 부족, 세 개의 섬, 그리고 풍부한 자원이 있습니다. 식민지 개척과 연락선을 활용하면 "
+"크게 유리해지지만, 다른 플레이어를 물리치는 데 꼭 필요한 것은 아닙니다. 전투를 늦추고 싶다면 마지막 네 플레이어를 끄면 됩니다."
 
 #: ../../../../data/maps/The_Long_Way.wmf/elemental:8
 msgid "The Long Way"

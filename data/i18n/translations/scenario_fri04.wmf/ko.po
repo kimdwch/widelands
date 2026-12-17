@@ -36,53 +36,53 @@ msgstr ""
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:31
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:33
 msgid "Find Reebaud"
-msgstr ""
+msgstr "리바우드 찾기"
 
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:34
 msgid "Expand your territory until you meet your old friend Reebaud."
-msgstr ""
+msgstr "영토를 넓혀 옛 친구 리바우드를 찾으십시오."
 
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:39
 msgid "Defeat the strangers"
-msgstr ""
+msgstr "이방인 물리치기"
 
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:41
 msgid "Defeat the Strangers"
-msgstr ""
+msgstr "이방인들을 물리치십시오"
 
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:42
 msgid "Defeat the hostile tribe."
-msgstr ""
+msgstr "적대적인 부족을 물리치십시오."
 
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:47
 msgid "Defeat the Empire"
-msgstr ""
+msgstr "제국 물리치기"
 
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:49
 msgid "Defeat the Imperial Legate"
-msgstr ""
+msgstr "제국 특별사절을 물리치십시오"
 
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:50
 msgid "Defeat Marcus Caius Iniucundus."
-msgstr ""
+msgstr "마르쿠스 카이우스 이니우쿤두스를 물리치십시오."
 
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:55
 msgid "Recruit & train"
-msgstr ""
+msgstr "모집 및 훈련"
 
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:57
 msgid "Recruit And Train Your Soldiers"
-msgstr ""
+msgstr "군인을 모집하고 훈련시키십시오"
 
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:58
 msgid ""
 "Train your soldiers while you are waiting for Reebaud to proclaim his "
 "soldiers battle-ready."
-msgstr ""
+msgstr "리바우드가 자기 군인들이 싸울 준비를 마쳤다고 알릴 때까지 기다리는 동안 군인들을 훈련시키십시오."
 
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:59
 msgid "You have one hour to train as many soldiers as you can."
-msgstr ""
+msgstr "한 시간 안에 최대한 많은 군인을 훈련시키십시오."
 
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:68
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:77
@@ -94,7 +94,7 @@ msgstr "돌아온 것을 환영합니다!"
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:78
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:84
 msgid "Arrived at last"
-msgstr ""
+msgstr "마침내 도착"
 
 #. TRANSLATORS: Claus Lembeck – Introduction 1
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:71
@@ -103,6 +103,8 @@ msgid ""
 "just in time; it caught us while we were on sea and we were all certain our "
 "ship was about to split and sink, and none of us would see our home again."
 msgstr ""
+"마르쿠스 카이우스 이니우쿤두스가 폭풍에 대해 한 말은 거짓이 아니었습니다. 우리는 간발의 차로 출항했지만 바다 한가운데서 폭풍을 "
+"만났고, 모두가 배가 두 동강 나 가라앉을 것이며 아무도 다시는 고향을 보지 못하리라 확신했습니다."
 
 #. TRANSLATORS: Claus Lembeck – Introduction 1
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:74
@@ -112,6 +114,8 @@ msgid ""
 "could continue sailing. Finally, we arrived as far North as it is possible "
 "to go by ship."
 msgstr ""
+"그러나 신께서는 자비로우셨고, 우리의 간절한 기도를 들으시어 우리를 살려 주셨습니다. 우리는 황량한 무인 해안에 배를 대고 배를 고친 "
+"뒤에야 항해를 이어 갈 수 있었습니다. 그리고 마침내 배로 갈 수 있는 가장 먼 북쪽 끝에 닿았습니다."
 
 #. TRANSLATORS: Claus Lembeck – Introduction 2
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:80
@@ -124,6 +128,10 @@ msgid ""
 "not regret that I will probably not be seeing him again. He set up his camp "
 "some distance away from mine so that we will not hinder each other."
 msgstr ""
+"이제 특별사절과 저는 더 이상 서로 볼일이 없습니다. 항해하는 동안 저는 그의 거만한 태도가 싫어졌고, 특히 갤리선 노예들을 업신여기는 "
+"모습은 견디기 어려웠습니다. 그는 노예들도 자신이나 저와 똑같은 사람이라는 생각은 해 본 적도 없는 듯했습니다. 설령 그런 생각을 "
+"했더라도, 그들의 불운은 그들 탓이라는 듯이 굴었습니다. 아마 그를 다시 볼 일은 없겠지만, 조금도 아쉽지 않습니다. 그는 서로 방해가 "
+"되지 않도록 제 진영에서 조금 떨어진 곳에 진을 쳤습니다."
 
 #. TRANSLATORS: Claus Lembeck – Introduction 3
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:86
@@ -133,6 +141,8 @@ msgid ""
 "I have seen no signs of human habitation around here yet, I have no doubt "
 "that we will find him soon."
 msgstr ""
+"하지만 이렇게 가까이 왔으니, 지난 일을 곱씹으며 가만히 앉아 있기엔 마음이 너무 급합니다. 어서 서두릅시다! 제 친구를 찾으러 "
+"갑시다. 아직 이 근처에서 사람이 사는 흔적은 보지 못했지만, 곧 그를 찾게 되리라 믿어 의심치 않습니다."
 
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:91
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:97
@@ -155,6 +165,7 @@ msgid ""
 "Our soldiers have sighted strangers – the first natives in this bleak "
 "countryside. Perhaps they know where Reebaud can be found?"
 msgstr ""
+"우리 군인들이 이방인들을 발견했습니다. 이 황량한 땅에서 처음 만나는 원주민입니다. 혹시 리바우드가 어디 있는지 알지도 모르겠습니다."
 
 #. TRANSLATORS: Claus Lembeck – Amazons 1b
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:100
@@ -163,22 +174,24 @@ msgid ""
 "Henneke. We come in search of my friend Reebaud. May I ask if you know where"
 " we may find him?"
 msgstr ""
+"평화를 빕니다, 선량한 분들이여! 저는 클라우스 렘벡이고, 이쪽은 제 아들 헨네케입니다. 우리는 제 친구 리바우드를 찾고 있습니다. "
+"혹시 그를 어디서 찾을 수 있는지 아십니까?"
 
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:104
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:116
 msgid "Enemies"
-msgstr ""
+msgstr "적"
 
 #. TRANSLATORS: Claus Lembeck – Amazons 1c
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:106
 msgid ""
 "Our soldiers have sighted strangers. These must be the intruders Reebaud "
 "mentioned."
-msgstr ""
+msgstr "우리 군인들이 이방인들을 발견했습니다. 리바우드가 말한 침입자들이 틀림없습니다."
 
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:110
 msgid "Trespassers"
-msgstr ""
+msgstr "침입자"
 
 #. TRANSLATORS: Linthesilea – Amazons 2. She does not speak this language
 #. well, but she does manage to convey her meaning.
@@ -187,11 +200,12 @@ msgid ""
 "We – Amazons. You – strangers. Land – here – own – we. You – trespassers. "
 "You – enemies. We – you – all – make – dead!"
 msgstr ""
+"우리 – 아마존. 너희 – 이방인. 땅 – 여기 – 우리 – 것. 너희 – 침입자. 너희 – 적. 우리 – 너희 – 모두 – 죽인다!"
 
 #. TRANSLATORS: Henneke Lembeck – Amazons 3
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:118
 msgid "Not the friendliest of people…"
-msgstr ""
+msgstr "그다지 친절한 사람들은 아니군요…"
 
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:123
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:129
@@ -206,7 +220,7 @@ msgstr ""
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:186
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:193
 msgid "An Old Friend"
-msgstr ""
+msgstr "옛 친구"
 
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:124
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:130
@@ -221,13 +235,13 @@ msgstr ""
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:187
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:194
 msgid "Met up at last"
-msgstr ""
+msgstr "드디어 재회"
 
 #. TRANSLATORS: Claus Lembeck – Reebaud 1
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:126
 msgid ""
 "At last! These people’s buildings look familiar. It must be Reebaud’s tribe."
-msgstr ""
+msgstr "드디어! 이 사람들의 건물은 낯이 익습니다. 리바우드의 부족이 틀림없습니다."
 
 #. TRANSLATORS: Reebaud – Reebaud 2
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:132
@@ -235,6 +249,8 @@ msgid ""
 "Do my eyes deceive me, or is a spirit playing tricks on me? Surely it cannot"
 " be my old friend Claus who meets me so far away from home!"
 msgstr ""
+"내 눈이 나를 속이는 것이오, 아니면 귀신이 장난을 치는 것이오? 고향에서 이토록 먼 곳에서 내 오랜 친구 클라우스를 만나다니, 그럴 "
+"리가 없는데!"
 
 #. TRANSLATORS: Claus Lembeck – Reebaud 3
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:138
@@ -243,6 +259,8 @@ msgid ""
 "and I journeyed this far to seek you out. I cannot say how glad I am to have"
 " found you at last."
 msgstr ""
+"속임수도 착각도 아니오. 정말 나, 클라우스 렘벡이오! 내 아들 헨네케와 나는 그대를 찾아 이 먼 곳까지 왔소. 마침내 그대를 찾아서 "
+"얼마나 기쁜지 말로 다 할 수가 없구려."
 
 #. TRANSLATORS: Reebaud – Reebaud 4
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:144
@@ -252,6 +270,8 @@ msgid ""
 " Just as you once helped me fend off a Holstein invasion, I will now help my"
 " friend if I can."
 msgstr ""
+"나를 만나려고 그런 고생까지 했다니 마음이 든든하오. 하지만 그저 나와 다시 이야기나 나누려고 온 것은 아닐 테지. 무슨 근심이 있는 "
+"것이오? 예전에 그대가 홀슈타인의 침공을 막도록 나를 도와주었듯이, 이번에는 내가 할 수 있는 한 친구를 돕겠소."
 
 #. TRANSLATORS: Claus Lembeck – Reebaud 5
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:150
@@ -262,6 +282,9 @@ msgid ""
 "you directly; but I have made an arch-enemy of him by frequently aiding "
 "those he sought to conquer."
 msgstr ""
+"그렇소, 그대의 도움을 청하러 왔소. 덴마크의 왕 아테르다그를 기억할 것이오. 그자는 우리 프리지아인들을 여러 차례 몹시 괴롭혔지. "
+"그대는 그자와 직접 싸운 적이 없었소. 그대의 명성을 경계한 그자가 감히 정면으로 덤비지 못했으니까. 하지만 나는 그자가 정복하려던 "
+"이들을 번번이 도운 탓에 그자의 철천지원수가 되었소."
 
 #. TRANSLATORS: Claus Lembeck – Reebaud 5
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:153
@@ -273,6 +296,9 @@ msgid ""
 "friends on the mainland could help me, for Atterdag’s armies are so "
 "incredibly numerous that I knew they wouldn’t have stood a chance."
 msgstr ""
+"서너 달쯤 전에 – 긴 항해 동안 날짜 가는 것도 잊어버렸소 – 그자가 내 섬 퓌르에 군대를 상륙시켰소. 꼬박 다섯 주, 단 하루도 "
+"모자람 없이 이어진 전투 이야기는 생략하겠소. 짧고도 쓰라린 진실은, 내가 패해 도망칠 수밖에 없었다는 것이오. 본토의 친구들이 나를 "
+"도와주리라는 희망도 없었소. 아테르다그의 군대는 엄청나게 많아서 그들로서는 상대가 되지 않으리란 걸 알았으니까."
 
 #. TRANSLATORS: Claus Lembeck – Reebaud 6
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:159
@@ -282,6 +308,9 @@ msgid ""
 "come South with me and liberate Föhr, or at least to send with me a troop of"
 " your far-famed soldiers."
 msgstr ""
+"오직 그대만이 더없이 놀라운 무공으로 이름을 떨치고 있소. 그 사악한 덴마크인을 무찌를 수 있는 사람은 아마 이 세상에 그대뿐일 "
+"것이오. 부탁하오. 나와 함께 남쪽으로 가서 퓌르를 해방시켜 주시오. 그게 어렵다면 이름 높은 그대의 군인들을 한 부대라도 내게 딸려 "
+"보내 주시오."
 
 #. TRANSLATORS: Reebaud – Reebaud 7
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:165
@@ -295,6 +324,10 @@ msgid ""
 "We defeated them all, and believed to have found peace at last. And for four"
 " long years, life was peaceful indeed."
 msgstr ""
+"그대가 일주일만 일찍 왔더라면 당장 그 부탁을 들어주었을 것이오. 그런데 지금은 지평선 위에 골칫거리가 하나 나타났소. 이건 말 "
+"그대로의 뜻이오. 먼 곳에서 온 이방인들이 우리를 몰아내고 우리 땅을 차지하려 하고 있소. 예전에 우리가 궁지에 몰려 이곳에 살던 "
+"적대적인 이들에게서 이 땅을 빼앗았던 것처럼 말이오. 호전적인 야만인들, 그리고 터무니없는 요구를 해 대던 무릴리우스라는 제국의 악당이 "
+"있었지. 우리는 그들을 모두 물리치고 마침내 평화를 찾았다고 믿었소. 실제로 길고 긴 사 년 동안은 평화로웠소."
 
 #. TRANSLATORS: Reebaud – Reebaud 8a
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:171
@@ -311,6 +344,12 @@ msgid ""
 " South with you. For this period, you shall of course receive all the "
 "hospitality and courtesy we can offer."
 msgstr ""
+"그런데 방금 말했듯이, 짧은 여름이 찾아와 곳곳에서 눈이 녹고 먼 곳까지 오갈 수 있게 되자, 그 이방인들이 나타나 우리에게 싸움을 "
+"걸어왔소. 싸움 없는 삶에 젖어 방심하던 우리는 기습을 당했소. 수많은 훌륭한 군인들이 그들의 창에 쓰러졌소. 그중에는 나의 가장 친한 "
+"벗이자 가장 존경받는 조언자였던 하우케와, 내 하나뿐인 아들이자 후계자인 피테도 있었소. 그들의 교활한 전투 방식은 우리에게 처음 보는 "
+"것이었지만, 이제 상대가 누구인지 알았으니 결국 우리가 이기리라는 데에는 의심의 여지가 없소. 다만 그들을 물리치고 내가 안심하고 "
+"그대와 함께 남쪽으로 떠날 수 있게 되기까지는 아직 시간이 좀 걸릴 것 같소. 그동안 물론 우리가 베풀 수 있는 모든 환대와 예우를 "
+"받게 될 것이오."
 
 #. TRANSLATORS: Reebaud – Reebaud 8b
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:177
@@ -327,6 +366,11 @@ msgid ""
 "recuperate before we can send them into battle again. For this period, you "
 "shall of course receive all the hospitality and courtesy we can offer."
 msgstr ""
+"그런데 방금 말했듯이, 짧은 여름이 찾아와 곳곳에서 눈이 녹고 먼 곳까지 오갈 수 있게 되자, 그 이방인들이 나타나 우리에게 싸움을 "
+"걸어왔소. 싸움 없는 삶에 젖어 방심하던 우리는 기습을 당했소. 수많은 훌륭한 군인들이 그들의 창에 쓰러졌소. 그중에는 나의 가장 친한 "
+"벗이자 가장 존경받는 조언자였던 하우케와, 내 하나뿐인 아들이자 후계자인 피테도 있었소. 그들의 교활한 전투 방식은 우리에게 처음 보는 "
+"것이었지만, 상대가 누구인지 알게 된 뒤로는 결국 그들을 물리칠 수 있었소. 하지만 우리 군인들은 모두 격렬한 싸움으로 아직 지치고 "
+"다친 상태라, 다시 전투에 내보내려면 회복할 시간이 필요하오. 그동안 물론 우리가 베풀 수 있는 모든 환대와 예우를 받게 될 것이오."
 
 #. TRANSLATORS: Claus Lembeck – Reebaud 9a
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:183
@@ -336,6 +380,8 @@ msgid ""
 "spirit of our friendship, and in honour of the good men you lost, we will "
 "fight the invaders alongside you!"
 msgstr ""
+"우리는 이미 그 침입자들을 만난 것 같소. 그대들이 목숨을 걸고 싸우는 동안 우리가 벌꿀 술잔이나 기울이며 앉아 있는 것은 도리가 "
+"아니오. 우리의 우정을 걸고, 그리고 그대가 잃은 훌륭한 이들을 기리며, 우리도 그대와 함께 침략자들과 싸우겠소!"
 
 #. TRANSLATORS: Claus Lembeck – Reebaud 9b
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:189
@@ -345,6 +391,8 @@ msgid ""
 "honour of the good men you lost, we shall seek out those invaders and fight "
 "them alongside you!"
 msgstr ""
+"정말이지, 그대들이 목숨을 걸고 싸우는 동안 벌꿀 술잔이나 기울이며 앉아 있는 것은 도리가 아니오. 우리의 우정을 걸고, 그리고 그대가 "
+"잃은 훌륭한 이들을 기리며, 우리가 그 침략자들을 찾아내 그대와 함께 싸우겠소!"
 
 #. TRANSLATORS: Henneke Lembeck – Reebaud 9c
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:196
@@ -357,25 +405,29 @@ msgid ""
 " for our own soldiers, so that they may learn from yours and become as "
 "strong as possible before we return to our homeland."
 msgstr ""
+"명성이 결코 과장이 아니었다니 오히려 조금 아쉬울 정도입니다. 침략자들 이야기를 들으면서 그들과 함께 맞서 싸울 날을 고대하고 "
+"있었거든요. 잃으신 분들께 깊은 애도를 표합니다. 특히 그 이름이 길이 빛날 하우케 님을 끝내 뵙지 못하게 되어 안타깝습니다. 그쪽 "
+"군인들이 회복하는 동안, 제가 우리 군인들의 훈련을 맡겠습니다. 우리 군인들이 그쪽 군인들에게서 배워, 고향으로 돌아가기 전에 최대한 "
+"강해질 수 있도록 말입니다."
 
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:201
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:213
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:219
 msgid "An Old Enemy"
-msgstr ""
+msgstr "오랜 적"
 
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:202
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:214
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:220
 msgid "Treason"
-msgstr ""
+msgstr "반역"
 
 #. TRANSLATORS: Marcus Caius Iniucundus – Reebaud 10
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:204
 msgid ""
 "Wait a minute, you two. What was this you said? You assaulted and murdered "
 "Murilius, a Proconsule of the Empire?"
-msgstr ""
+msgstr "잠깐 기다리시오, 두 분. 방금 뭐라 했소? 제국의 총독인 무릴리우스를 습격해 살해했단 말이오?"
 
 #. TRANSLATORS: Marcus Caius Iniucundus – Reebaud 10
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:207
@@ -385,6 +437,9 @@ msgid ""
 "neglected to pay his taxes from need or greed, and that I now discovered "
 "that he and all his men were foully murdered by arrogant invaders!"
 msgstr ""
+"이건 도저히 용납할 수 없소. 나는 제국의 특별사절, 마르쿠스 카이우스 이니우쿤두스요. 무릴리우스가 세금을 내지 않은 것이 궁핍 "
+"때문인지 탐욕 때문인지 조사하라는 명을 받고 왔건만, 그와 그의 부하들이 모두 오만한 침략자들에게 비열하게 살해당했다는 사실을 알게 "
+"되다니!"
 
 #. TRANSLATORS: Marcus Caius Iniucundus – Reebaud 10
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:210
@@ -395,6 +450,9 @@ msgid ""
 "have participated in the fighting then, whom I will keep alive to replace "
 "the handful of galley slaves who did not survive the latest journey."
 msgstr ""
+"그대들은 그 짓으로 제국의 분노를 자초했소. 유피테르 옵티무스 막시무스께 맹세컨대, 그대들과 그대들의 족속이 모두 피 웅덩이에 쓰러질 "
+"때까지 결코 쉬지 않겠소. 다만 그때 싸움에 가담하기엔 너무 어렸던 자들에게만은 자비를 베풀겠소. 그들은 살려 두었다가, 지난 항해에서 "
+"살아남지 못한 몇몇 갤리선 노예들의 빈자리를 채우게 할 것이오."
 
 #. TRANSLATORS: Reebaud – Reebaud 11
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:216
@@ -403,6 +461,8 @@ msgid ""
 "appointed a representative of the Empire? Claus, what did you bring that "
 "deplorable jester with you for?"
 msgstr ""
+"오, 이거 무서워 죽겠군. 이보시오, 제국의 대리인으로 임명되려면 어리석어야 한다는 조건이라도 있소? 클라우스, 저 한심한 광대는 대체 "
+"뭣하러 데려온 것이오?"
 
 #. TRANSLATORS: Claus Lembeck – Reebaud 12
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:222
@@ -412,10 +472,12 @@ msgid ""
 "that it is I who brought this trouble to you, the least I can do is to take "
 "responsibility for ridding you of him."
 msgstr ""
+"미안하오. 그가 자기 배에 태워 주겠다고 해서 함께 왔을 뿐, 그가 그대에게 시비를 걸 줄은 알 길도 없었고 그렇게 생각할 이유도 "
+"없었소. 하지만 이 골칫거리를 그대에게 끌고 온 것이 나이니, 최소한 그자를 없애는 일만큼은 내가 책임지겠소."
 
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:228
 msgid "Something is going on…"
-msgstr ""
+msgstr "뭔가 심상치 않습니다…"
 
 #. TRANSLATORS: Henneke Lembeck – Reebaud in danger
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:230
@@ -425,15 +487,18 @@ msgid ""
 "before he could tell us more. His armour and weaponry looked startlingly "
 "familiar. I wonder if Reebaud’s tribe is in danger?"
 msgstr ""
+"오늘 북서쪽 국경 근처에서 부상당한 군인을 만났습니다. 그는 자기 부족이 사나운 이방인들에게 공격받고 있다고 헐떡이며 말했지만, 더 "
+"자세한 이야기를 하기 전에 숨을 거두었습니다. 그의 갑옷과 무기는 놀랄 만큼 낯이 익었습니다. 혹시 리바우드의 부족이 위험에 처한 것은 "
+"아닐까요?"
 
 #. TRANSLATORS: Henneke Lembeck – Reebaud in danger
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:233
 msgid "We must hurry."
-msgstr ""
+msgstr "서둘러야 합니다."
 
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:238
 msgid "We are too late"
-msgstr ""
+msgstr "너무 늦었습니다"
 
 #. TRANSLATORS: Henneke Lembeck – Reebaud defeated 1
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:240
@@ -442,6 +507,8 @@ msgid ""
 "something about his tribe being attacked and vanquished by vicious "
 "strangers. With his last breath he told us his leader’s name: Reebaud."
 msgstr ""
+"오늘 북서쪽 국경 근처에서 부상당한 군인을 만났습니다. 그는 자기 부족이 사나운 이방인들에게 공격받아 무너졌다고 헐떡이며 말했습니다. "
+"그리고 마지막 숨을 거두며 자기 지도자의 이름을 알려 주었습니다. 리바우드라고."
 
 #. TRANSLATORS: Henneke Lembeck – Reebaud defeated 1
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:243
@@ -450,6 +517,8 @@ msgid ""
 "hours before we could meet him. There is no hope in this world for any of "
 "us."
 msgstr ""
+"너무 늦었습니다. 리바우드가 바로 손 닿는 곳에 있었는데, 우리가 그를 만나기 불과 몇 시간 전에 패하고 말았습니다. 이제 이 세상에 "
+"우리 누구에게도 희망은 없습니다."
 
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:244
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:253
@@ -470,12 +539,12 @@ msgstr ""
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:249
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:258
 msgid "Defeat"
-msgstr ""
+msgstr "패배"
 
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:250
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:259
 msgid "We have lost"
-msgstr ""
+msgstr "우리가 졌습니다"
 
 #. TRANSLATORS: Reebaud – Reebaud defeated 2
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:252
@@ -486,6 +555,9 @@ msgid ""
 "Claus in his predicament. May the gods take pity on him, but I fear that all"
 " hope is lost."
 msgstr ""
+"적들이 우리의 마지막 창고를 파괴했소. 이런 형세에서 살아남을 수 있는 부족은 없으니, 이제 우리가 할 수 있는 일은 고개를 꼿꼿이 "
+"들고 정해진 운명을 맞이하는 것뿐이오. 단 하나 한스러운 것은 곤경에 처한 내 오랜 친구 클라우스를 돕지 못한다는 것이오. 신들께서 "
+"그를 가엾이 여기시기를. 하지만 모든 희망이 사라진 것 같아 두렵소."
 
 #. TRANSLATORS: Claus Lembeck – Player defeated
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:261
@@ -496,14 +568,17 @@ msgid ""
 " this my hubris, and He, not some random gaggle of strangers, has finalized "
 "our sad destiny."
 msgstr ""
+"거의 다 왔는데, 적들이 우리의 마지막 창고를 파괴하고 말았습니다. 하찮은 이방인들조차 당해 내지 못하면서 아테르다그를 물리칠 수 "
+"있으리라 여긴 것이 어리석었는지도 모릅니다. 신께서는 저의 이 오만을 못마땅히 여기셨고, 웬 오합지졸 이방인들이 아니라 바로 그분께서 "
+"우리의 슬픈 운명을 정하신 것입니다."
 
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:267
 msgid "Expansion"
-msgstr ""
+msgstr "확장"
 
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:268
 msgid "We are being cut off"
-msgstr ""
+msgstr "길이 막히고 있습니다"
 
 #. TRANSLATORS: Henneke Lembeck – Empire expands
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:270
@@ -512,6 +587,8 @@ msgid ""
 "perfectly within his rights to do so, I am worried that we might be cut off "
 "from Reebaud’s land if we don’t watch out."
 msgstr ""
+"마르쿠스 카이우스 이니우쿤두스가 빠르게 영토를 넓히고 있습니다. 그럴 권리야 충분히 있지만, 조심하지 않으면 리바우드의 땅으로 가는 "
+"길이 막힐까 걱정됩니다."
 
 #. TRANSLATORS: Henneke Lembeck – Empire expands
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:273
@@ -520,6 +597,8 @@ msgid ""
 "direction we need to head, I’d advise to focus on spreading westwards for "
 "now before Marcus Caius Iniucundus blocks us out on this frontier."
 msgstr ""
+"우리도 영토 확장에 속도를 내야 합니다. 어느 방향으로 가야 할지 모르니, 마르쿠스 카이우스 이니우쿤두스가 이쪽 경계를 막아 버리기 "
+"전에 당분간은 서쪽으로 뻗어 나가는 데 집중하는 것이 좋겠습니다."
 
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:277
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:283
@@ -531,40 +610,40 @@ msgstr "이김"
 
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:278
 msgid "Intruders defeated"
-msgstr ""
+msgstr "침입자 격퇴"
 
 #. TRANSLATORS: Claus Lembeck – Victory over Amazons
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:280
 msgid ""
 "These intruders were not as strong as they thought. They will trouble you no"
 " more."
-msgstr ""
+msgstr "이 침입자들은 생각만큼 강하지 않았소. 더는 그대를 괴롭히지 못할 것이오."
 
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:284
 msgid "Strangers defeated"
-msgstr ""
+msgstr "이방인 격퇴"
 
 #. TRANSLATORS: Claus Lembeck – Victory over Amazons
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:286
 msgid ""
 "These strangers were not as strong as they thought. Whoever they were, they "
 "will trouble us no more."
-msgstr ""
+msgstr "이 이방인들은 생각만큼 강하지 않았습니다. 그들이 누구였든, 더는 우리를 괴롭히지 못할 것입니다."
 
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:290
 msgid "Legate defeated"
-msgstr ""
+msgstr "특별사절 격퇴"
 
 #. TRANSLATORS: Reebaud – Victory over Empire
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:292
 msgid ""
 "Attempting to take me on is the last mistake you ever made, foolish legate."
-msgstr ""
+msgstr "나에게 덤빈 것이 네 생애 마지막 실수였다, 어리석은 특별사절아."
 
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:296
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:305
 msgid "We have won"
-msgstr ""
+msgstr "우리가 이겼습니다"
 
 #. TRANSLATORS: Reebaud – Victory
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:298
@@ -573,6 +652,8 @@ msgid ""
 "my soldiers except for a small garrison to safeguard my lands, and we will "
 "reconquer your island!"
 msgstr ""
+"적들을 물리쳤소. 이제 내 땅을 지킬 작은 수비대만 남기고 내 모든 군인을 이끌고 그대와 함께 남쪽으로 가겠소. 함께 그대의 섬을 "
+"되찾읍시다!"
 
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:299
 #: ../../../../data/campaigns/fri04.wmf/scripting/texts.lua:308
@@ -594,6 +675,8 @@ msgid ""
 "my soldiers except for a small garrison to safeguard my lands, and we will "
 "reconquer your island!"
 msgstr ""
+"우리 군인들도 회복했고, 그대는 그동안 군대를 강하게 키우며 시간을 알차게 보냈소. 이제 내 땅을 지킬 작은 수비대만 남기고 내 모든 "
+"군인을 이끌고 그대와 함께 남쪽으로 가겠소. 함께 그대의 섬을 되찾읍시다!"
 
 #. TRANSLATORS: This is a building name used in lists of buildings
 #: ../../../../data/campaigns/fri04.wmf/scripting/tribes/empire_port_large/init.lua:8

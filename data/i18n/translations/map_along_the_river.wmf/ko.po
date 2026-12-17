@@ -23,77 +23,77 @@ msgstr ""
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/functions.lua:62
 msgid "%1% unit of %2% has been brought to your ‘%3%’ building."
 msgid_plural "%1% units of %2% have been brought to your ‘%3%’ building."
-msgstr[0] ""
+msgstr[0] "%2% %1%개가 ‘%3%’ 건물로 운반되었습니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/functions.lua:60
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/functions.lua:62
 msgid "Transport"
-msgstr ""
+msgstr "운송"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/init.lua:211
 msgid ""
 "Four shovels for removing the swamps have been collected at the warehouse."
-msgstr ""
+msgstr "늪지대를 메울 삽 네 자루가 창고에 모였습니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/init.lua:211
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/init.lua:220
 msgid "Shovels"
-msgstr ""
+msgstr "삽"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/init.lua:220
 msgid ""
 "Four more shovels for removing the swamps have been collected at the "
 "warehouse."
-msgstr ""
+msgstr "늪지대를 메울 삽 네 자루가 창고에 추가로 모였습니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:7
 msgid "Defeat Törver"
-msgstr ""
+msgstr "퇴르베르 격파"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:9
 msgid "Defeat the Armies of Törver"
-msgstr ""
+msgstr "퇴르베르의 군대 격파"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:10
 msgid ""
 "Törver is the enemy in the North, who is fighting under the red banner."
-msgstr ""
+msgstr "퇴르베르는 북쪽의 적으로, 붉은 깃발 아래 싸우고 있습니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:16
 msgid "Build a port"
-msgstr ""
+msgstr "항구 건설"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:18
 msgid "Build a Port in the North"
-msgstr ""
+msgstr "북쪽에 항구 건설"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:19
 msgid ""
 "We should build a port in Törver’s former land to be ready to send an "
 "expedition as soon as we found out how to build ships."
-msgstr ""
+msgstr "배 만드는 법을 알아내는 즉시 탐험을 보낼 수 있도록, 퇴르베르의 옛 땅에 항구를 지어 두어야 합니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:25
 msgid "Conquer pirate sentry"
-msgstr ""
+msgstr "해적 초소 점령"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:27
 msgid "Conquer the Pirate Sentry"
-msgstr ""
+msgstr "해적 초소 점령"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:28
 msgid ""
 "Conquer the pirate sentry near the brook to the East. Hopefully we will find"
 " out what happened to the gold in this area."
-msgstr ""
+msgstr "동쪽 개울 근처에 있는 해적 초소를 점령하십시오. 이 지역의 금이 어떻게 된 것인지 알아낼 수 있으면 좋겠습니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:34
 msgid "Build warehouse"
-msgstr ""
+msgstr "창고 건설"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:36
 msgid "Build a Warehouse near the Pirate Sentry"
-msgstr ""
+msgstr "해적 초소 근처에 창고 건설"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:37
 msgid ""
@@ -101,80 +101,82 @@ msgid ""
 "will need it as a basis for further exploration. Furthermore we could use it"
 " to store some gold that we will mine from the surrounding hills."
 msgstr ""
+"개울 근처에서 점령한 해적 초소 가까이에 창고를 지으십시오. 앞으로 이 일대를 탐사할 거점으로 필요합니다. 또한 주변 언덕에서 캐낼 "
+"금을 보관하는 데에도 쓸 수 있습니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:43
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:52
 msgid "Bring shovels"
-msgstr ""
+msgstr "삽 운반"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:45
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:54
 msgid "Bring Four Shovels to the new Warehouse"
-msgstr ""
+msgstr "새 창고로 삽 네 자루 운반"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:46
 msgid "They will be handed out to some volunteers for drying up the swamps."
-msgstr ""
+msgstr "삽은 늪지대를 메울 자원자들에게 나누어 줄 것입니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:55
 msgid ""
 "They will be handed out to additional volunteers for drying up the swamps."
-msgstr ""
+msgstr "삽은 늪지대를 메울 자원자들에게 추가로 나누어 줄 것입니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:61
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:93
 msgid "Defeat the pirates"
-msgstr ""
+msgstr "해적 격파"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:63
 msgid "Defeat the Pirates"
-msgstr ""
+msgstr "해적 격파"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:64
 msgid ""
 "Free our neighbourhood from the pirate menace. The pirates are fighting "
 "under the grey banner."
-msgstr ""
+msgstr "우리 이웃 땅을 해적의 위협에서 해방하십시오. 해적은 회색 깃발 아래 싸우고 있습니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:70
 msgid "Free our scout from the pirates"
-msgstr ""
+msgstr "해적에게서 정찰병 구출"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:72
 msgid "Conquer the Stronghold on the Island"
-msgstr ""
+msgstr "섬의 요새 점령"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:73
 msgid "This is where the scout is held captive."
-msgstr ""
+msgstr "정찰병이 이곳에 붙잡혀 있습니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:79
 msgid "Defeat Hjalmar"
-msgstr ""
+msgstr "얄마르 격파"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:81
 msgid "Defeat the Armies of Hjalmar"
-msgstr ""
+msgstr "얄마르의 군대 격파"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:82
 msgid ""
 "Hjalmar is the enemy north of the former pirates, who is fighting under the "
 "green banner."
-msgstr ""
+msgstr "얄마르는 옛 해적 땅 북쪽의 적으로, 초록 깃발 아래 싸우고 있습니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:88
 msgid "Defeat Runar"
-msgstr ""
+msgstr "루나르 격파"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:90
 msgid "Defeat the Armies of Runar"
-msgstr ""
+msgstr "루나르의 군대 격파"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:91
 msgid ""
 "Runar is the enemy south-east of the former pirates, who is fighting under "
 "the yellow banner."
-msgstr ""
+msgstr "루나르는 옛 해적 땅 남동쪽의 적으로, 노란 깃발 아래 싸우고 있습니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:10
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:26
@@ -196,15 +198,15 @@ msgstr ""
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:147
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:156
 msgid "Your Advisor"
-msgstr ""
+msgstr "조언자"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:11
 msgid "Along the River"
-msgstr ""
+msgstr "강을 따라"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:12
 msgid "Sire, let me inform you about the surrounding tribes."
-msgstr ""
+msgstr "폐하, 주변 부족들에 대해 말씀드리겠습니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:14
 msgid ""
@@ -212,6 +214,8 @@ msgid ""
 "Törver, that is rapidly building up its armies. They may soon have become "
 "too strong to be defeated."
 msgstr ""
+"북쪽에서는 군벌 퇴르베르가 이끄는 호전적인 부족이 우리를 위협하고 있습니다. 그들은 빠르게 군대를 키우고 있어, 머지않아 우리가 이길 "
+"수 없을 만큼 강해질지도 모릅니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:16
 msgid ""
@@ -219,6 +223,8 @@ msgid ""
 "pirates, led by their insane Arvid. Their presence blocks our ways to other "
 "tribes."
 msgstr ""
+"북동쪽의 넓은 지역은 광기에 사로잡힌 아르비드가 이끄는 무법 해적 떼에게 시달리고 있습니다. 그들 때문에 다른 부족들에게 가는 길이 "
+"막혀 있습니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:18
 msgid ""
@@ -226,6 +232,8 @@ msgid ""
 "have been in war with him before the pirates occupied the eastern area. His "
 "strength is based on his vast industry and large armies."
 msgstr ""
+"강 건너편에는 수수께끼에 싸인 루나르 왕의 풍요로운 땅이 있습니다. 해적들이 동쪽 지역을 점령하기 전에는 우리와 전쟁을 벌였던 "
+"자입니다. 그의 힘은 거대한 산업과 대군에서 나옵니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:20
 msgid ""
@@ -233,16 +241,18 @@ msgid ""
 " chieftain Hjalmar. They have had a long time of preparement to build up "
 "their deterring armies."
 msgstr ""
+"해적 너머의 땅은 강대한 족장 얄마르가 이끄는 발전된 부족의 것입니다. 그들은 오랜 시간 준비하여 누구도 넘보지 못할 군대를 길러 "
+"왔습니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:22
 msgid ""
 "The situation looks quite perilous and my advice is that we direct our "
 "efforts towards building up a strong army."
-msgstr ""
+msgstr "상황이 꽤나 위태롭습니다. 강한 군대를 키우는 데 힘을 쏟으시기를 권합니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:27
 msgid "Our northern enemy"
-msgstr ""
+msgstr "북쪽의 적"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:28
 msgid ""
@@ -250,22 +260,24 @@ msgid ""
 " our rival in the North is still stronger than all our armies combined. We "
 "should avoid a conflict until we are able to defeat them."
 msgstr ""
+"폐하, 우리 군인들은 어떤 적이든 두려움 없이 맞서겠지만, 북쪽의 적수는 아직 우리 군대를 모두 합친 것보다도 강합니다. 그들을 물리칠 "
+"수 있을 때까지는 충돌을 피해야 합니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:30
 msgid ""
 "Be patient and recognize that a strong army is indispensable in this "
 "situation. Törver has a very bad reputation."
-msgstr ""
+msgstr "인내심을 가지십시오. 지금 같은 상황에서는 강한 군대가 반드시 필요합니다. 퇴르베르는 악명이 아주 높은 자입니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:35
 msgid "Peril from the North"
-msgstr ""
+msgstr "북쪽의 위협"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:36
 msgid ""
 "Sire, we received an alarming message from one of our explorers. Törver is "
 "expanding his front line and approaching our territory."
-msgstr ""
+msgstr "폐하, 탐험가 한 명이 놀라운 소식을 전해 왔습니다. 퇴르베르가 전선을 넓히며 우리 영토로 다가오고 있다고 합니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:38
 msgid ""
@@ -273,15 +285,17 @@ msgid ""
 "northern enemy, we will enlarge our territory and find more resources to "
 "strengthen our armies."
 msgstr ""
+"언제까지나 그들의 군대와 싸움을 피할 수는 없습니다. 북쪽의 적을 정복하면 영토를 넓히고, 군대를 강화할 자원도 더 찾을 수 있을 "
+"것입니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:40
 msgid ""
 "We can then also use their access to the lake in order to explore more land."
-msgstr ""
+msgstr "그러면 그들이 쓰던 호숫가를 이용해 더 많은 땅을 탐험할 수도 있습니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:46
 msgid "On the good way"
-msgstr ""
+msgstr "순조로운 진행"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:47
 msgid ""
@@ -290,10 +304,12 @@ msgid ""
 "easily. In a desperate move Törver has called in a group of hardened "
 "mercenaries."
 msgstr ""
+"폐하, 퇴르베르와의 전투가 영광스럽게 진행되고 있으며 그의 군대 중 가장 강한 부대는 이미 무찔렀습니다. 하지만 이 적은 쉽게 무너지지 "
+"않을 것입니다. 퇴르베르가 최후의 수단으로 노련한 용병 무리를 불러들였습니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:52
 msgid "The great lake"
-msgstr ""
+msgstr "거대한 호수"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:53
 msgid ""
@@ -301,6 +317,8 @@ msgid ""
 "their excellent access to the adjacent great lake. A port in the North will "
 "give us better opportunities to have contact with other tribes."
 msgstr ""
+"폐하, 퇴르베르의 땅을 정복했으니 이제 인접한 거대한 호수로 나가는 훌륭한 길목을 활용할 수 있습니다. 북쪽에 항구를 지으면 다른 "
+"부족들과 접촉할 기회가 더 많아질 것입니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:55
 msgid ""
@@ -308,16 +326,18 @@ msgid ""
 "ships. Unfortunately, the texts are written in a language that is unknown to"
 " us. Our wise men will try to translate these descriptions."
 msgstr ""
+"퇴르베르의 본부에서 배를 건조하는 방법이 적힌 문서를 찾았습니다. 안타깝게도 우리가 모르는 언어로 쓰여 있습니다. 현자들이 이 문서를 "
+"해독해 보겠다고 합니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:61
 msgid "Searching for gold"
-msgstr ""
+msgstr "금을 찾아서"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:62
 msgid ""
 "Sire, our men have located an isolated enemy pirate sentry. The abandoned "
 "huts indicate that there is gold nearby."
-msgstr ""
+msgstr "폐하, 우리 병사들이 외따로 떨어진 해적 초소를 찾아냈습니다. 버려진 오두막들을 보면 근처에 금이 있는 것 같습니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:64
 msgid ""
@@ -326,10 +346,12 @@ msgid ""
 "to be very good fighters. It is best to establish a strong military presence"
 " here before we proceed."
 msgstr ""
+"하지만 초소를 점령하려면 신중해야 합니다. 아직 보이지 않는 적 건물이 더 있을 수 있고, 해적들은 싸움을 아주 잘하기로 유명합니다. "
+"진격하기 전에 이곳에 강력한 군사력을 갖춰 두는 것이 좋겠습니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:70
 msgid "Found a treasure"
-msgstr ""
+msgstr "보물 발견"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:71
 msgid ""
@@ -337,6 +359,8 @@ msgid ""
 "have been looted from the gold diggers’ huts nearby. This gold ore will be "
 "transported to our headquarters."
 msgstr ""
+"폐하, 해적 초소 안에서 금 광석 25개를 찾았습니다. 근처 금 채취꾼의 오두막에서 약탈한 것인 듯합니다. 이 금 광석은 우리 본부로 "
+"옮기겠습니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:73
 msgid ""
@@ -345,11 +369,13 @@ msgid ""
 "this area. There is a good building spot only three steps away from the "
 "sentry."
 msgstr ""
+"이 지역으로 무사히 세력을 넓혔으니, 이 일대를 더 탐사할 수 있도록 초소 바로 남서쪽에 창고를 짓는 것을 고려해 보십시오. 초소에서 "
+"겨우 세 걸음 떨어진 곳에 좋은 건설 부지가 있습니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:79
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:86
 msgid "Removing the swamps"
-msgstr ""
+msgstr "늪지대 제거"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:80
 msgid ""
@@ -358,6 +384,8 @@ msgid ""
 "continue. If you bring enough shovels to the new warehouse then volunteers "
 "will remove the swamps."
 msgstr ""
+"폐하, 우기 때문에 동쪽 개울을 따라 늪지대가 생겨 지나갈 수가 없습니다. 계속 나아가려면 늪을 메워야 합니다. 새 창고로 삽을 충분히 "
+"가져다주시면 자원자들이 늪지대를 메우겠다고 합니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:87
 msgid ""
@@ -365,6 +393,8 @@ msgid ""
 "will not have removed the swamps before the next wet season. If you bring "
 "more shovels to the new warehouse then more volunteers will join in."
 msgstr ""
+"폐하, 삽을 모두 나누어 주었지만 이 속도라면 다음 우기가 오기 전까지 늪지대를 다 메우지 못할 것입니다. 새 창고로 삽을 더 "
+"가져다주시면 더 많은 자원자가 나설 것입니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:94
 msgid ""
@@ -372,20 +402,22 @@ msgid ""
 "and finish them off. Maybe there are even more treasures hidden in their "
 "territory."
 msgstr ""
+"폐하, 이제 해적의 은신처로 갈 수 있게 되었으니 그곳을 점령해 해적들을 끝장내야 합니다. 그들의 영토에 보물이 더 숨겨져 있을지도 "
+"모릅니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:100
 msgid "The pirates were defeated."
-msgstr ""
+msgstr "해적을 물리쳤습니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:101
 msgid ""
 "Sire, we have defeated the pirates. They have hidden some gold in their last"
 " bastion which is now being transferred to our headquarters."
-msgstr ""
+msgstr "폐하, 해적을 물리쳤습니다. 그들이 마지막 거점에 숨겨 둔 금이 있어 지금 우리 본부로 옮기고 있습니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:106
 msgid "Pirates are regrouping"
-msgstr ""
+msgstr "해적들이 다시 모이고 있습니다"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:107
 msgid ""
@@ -394,10 +426,12 @@ msgid ""
 "lost strength. Our dwindling resources can become a problem with such a "
 "mighty enemy in front of us."
 msgstr ""
+"폐하, 우리의 공격을 받은 해적들이 다른 부족의 해적들과 합류해 다시 세력을 모으기 시작했습니다. 잃었던 힘을 상당 부분 되찾을 수도 "
+"있습니다. 이렇게 강력한 적을 앞에 두고 자원이 줄어드는 것은 문제가 될 수 있습니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:112
 msgid "Pirates on the run"
-msgstr ""
+msgstr "달아나는 해적들"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:113
 msgid ""
@@ -405,10 +439,12 @@ msgid ""
 "them have fled and moved away in small boats. It is unknown in which "
 "direction they have escaped."
 msgstr ""
+"폐하, 해적을 몰아내려는 우리의 노력이 결실을 맺어 많은 해적이 작은 배를 타고 달아났습니다. 어느 방향으로 도망쳤는지는 알 수 "
+"없습니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:118
 msgid "Ability to build shipyards"
-msgstr ""
+msgstr "조선소 건설 가능"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:119
 msgid ""
@@ -416,10 +452,12 @@ msgid ""
 "decipher the strange language in Törver’s descriptions that we had found in "
 "his headquarters. From now on we are able to build shipyards."
 msgstr ""
+"폐하, 오랜 연구 끝에 현자들이 마침내 퇴르베르의 본부에서 찾은 문서의 낯선 언어를 해독해 냈습니다. 이제부터 조선소를 지을 수 "
+"있습니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:124
 msgid "Our scout has been captured"
-msgstr ""
+msgstr "정찰병이 붙잡혔습니다"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:125
 msgid ""
@@ -427,6 +465,8 @@ msgid ""
 "their island. He is the only person who knows the way through the swamps "
 "towards Hjalmar."
 msgstr ""
+"폐하, 우리 정찰병 한 명이 해적에게 붙잡혀 그들의 섬으로 끌려갔습니다. 그는 늪지대를 지나 얄마르에게 가는 길을 아는 유일한 "
+"사람입니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:127
 msgid ""
@@ -434,10 +474,12 @@ msgid ""
 "We should use the knowledge about shipbuilding that we took from Törver to "
 "build ships and attack their positions."
 msgstr ""
+"어부들의 말에 따르면 그는 섬의 요새에 갇혀 있다고 합니다. 퇴르베르에게서 얻은 조선 지식을 활용해 배를 만들고 그들의 거점을 공격해야 "
+"합니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:133
 msgid "Island conquered"
-msgstr ""
+msgstr "섬 점령"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:134
 msgid ""
@@ -445,26 +487,27 @@ msgid ""
 "It turns out that the pirates have left a large amount of gold, beer, and "
 "weapons on the island."
 msgstr ""
+"폐하, 우리 군인들이 섬을 점령하고 정찰병을 구해 냈습니다. 알고 보니 해적들이 섬에 많은 양의 금과 보리 술, 무기를 남겨 두었습니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:139
 msgid "The scout returns"
-msgstr ""
+msgstr "정찰병의 귀환"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:140
 msgid ""
 "Sire, our scout has returned to our territory, and he has shown us the road "
 "through the swamps towards Hjalmar."
-msgstr ""
+msgstr "폐하, 정찰병이 우리 영토로 돌아와 늪지대를 지나 얄마르에게 가는 길을 알려 주었습니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:142
 msgid ""
 "He noticed that we can also move along the other side of the mountain, in "
 "case we might fail here, but it will be much more difficult to do."
-msgstr ""
+msgstr "그의 말로는 이곳에서 실패하더라도 산 반대편으로 돌아갈 수도 있지만, 그쪽 길은 훨씬 더 험난하다고 합니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:148
 msgid "The last frontier"
-msgstr ""
+msgstr "최후의 전선"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:149
 msgid ""
@@ -472,11 +515,13 @@ msgid ""
 "final enemy. They have been expecting us for a long time and will be "
 "prepared for the heaviest battle in their lifetime."
 msgstr ""
+"폐하, 거의 모든 군대를 무찌르고 이제 마지막 적에게 다가가고 있습니다. 그들은 오래전부터 우리를 기다려 왔으며, 일생일대의 격전에 "
+"대비하고 있을 것입니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:151
 msgid ""
 "Make sure that our armies are at full strength and then act decisively."
-msgstr ""
+msgstr "우리 군대가 전력을 완전히 갖추도록 한 뒤 단호하게 행동하십시오."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:157
 msgid "Victory!"
@@ -484,7 +529,7 @@ msgstr "이겼습니다!"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:158
 msgid "Sire, my congratulations!"
-msgstr ""
+msgstr "폐하, 축하드립니다!"
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:160
 msgid ""
@@ -492,7 +537,8 @@ msgid ""
 " conquered our rivalling tribes, but you have also captured the hearts of "
 "your loving people."
 msgstr ""
+"모든 목표를 달성하고 모든 적을 물리치셨습니다. 경쟁 부족들을 정복하셨을 뿐 아니라, 폐하를 사랑하는 백성들의 마음까지 사로잡으셨습니다."
 
 #: ../../../../data/maps/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:162
 msgid "Your name will be remembered forever."
-msgstr ""
+msgstr "폐하의 이름은 영원히 기억될 것입니다."

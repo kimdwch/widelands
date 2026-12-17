@@ -83,6 +83,8 @@ msgid ""
 "farm and a mill. The two kinds of flour together with water from a well will"
 " be baked into bread in a bakery, so build a bakery and a well, too."
 msgstr ""
+"식량은 광산과 군사 훈련소에 매우 중요합니다. 농장과 검은뿌리 농장을 각각 하나 이상, 그리고 방앗간을 지어 식량 생산 체계를 제대로 "
+"갖추십시오. 두 가지 가루를 우물의 물과 함께 빵집에서 구워 빵을 만드니, 빵집과 우물도 지으십시오."
 
 #: ../../../../data/campaigns/atl01.wmf/scripting/texts.lua:56
 msgid ""
@@ -92,6 +94,8 @@ msgid ""
 "breeding more. The smoking happens in a smokery, you will need at least two "
 "of those."
 msgstr ""
+"그 밖에 중요한 식량은 훈제 물고기와 훈제 고기입니다. 날고기는 사냥꾼이 가져옵니다. 어부는 바다에서 물고기를 잡고, 양식업자는 "
+"물고기를 번식시켜 물고기 떼가 사라지지 않도록 합니다. 훈제는 훈제소에서 하며, 훈제소는 적어도 두 개가 필요합니다."
 
 #: ../../../../data/campaigns/atl01.wmf/scripting/texts.lua:57
 msgid "Build a farm and a blackroot farm"
@@ -661,18 +665,18 @@ msgstr "고민해봤어요, 시돌러스. 이제 때가 된 것 같아요. 우�
 
 #: ../../../../data/campaigns/atl01.wmf/scripting/texts.lua:314
 msgid "Loftomor Reports"
-msgstr ""
+msgstr "로프트모르의 보고"
 
 #. TRANSLATORS: Loftomor
 #: ../../../../data/campaigns/atl01.wmf/scripting/texts.lua:317
 msgid ""
 "May Satul warm you, Jundlina! We have completed a toolsmithy and now our "
 "toolsmiths will produce new tools in an instant."
-msgstr ""
+msgstr "사툴의 온기가 함께하기를, 준드리나 님! 도구 제작소를 완성했으니 이제 도구 대장장이들이 새 도구를 금세 만들어 낼 것입니다."
 
 #: ../../../../data/campaigns/atl01.wmf/scripting/texts.lua:320
 msgid "Jundlina Reminds"
-msgstr ""
+msgstr "준드리나의 당부"
 
 #. TRANSLATORS: Jundlina
 #: ../../../../data/campaigns/atl01.wmf/scripting/texts.lua:323
@@ -682,6 +686,8 @@ msgid ""
 "tools is an art for us, requiring a precise tool like a saw, not a brutal "
 "hammer like for the other tribes."
 msgstr ""
+"그대에게도 사툴의 온기가 함께하기를, 로프트모르. 반가운 소식이오. 하지만 도구 대장장이에게는 톱이 있어야 한다는 것을 잊지 마시오. "
+"우리에게 도구 만들기는 하나의 예술이라, 다른 부족들처럼 투박한 망치가 아니라 톱 같은 정밀한 도구가 필요하오."
 
 #: ../../../../data/campaigns/atl01.wmf/scripting/texts.lua:329
 msgid "Jundlina Writes a Letter"
@@ -872,6 +878,8 @@ msgid ""
 "sturdier. If we build them correctly, I am confident that we can sail a much"
 " longer distance with them and maybe escape from Lutas’s influence."
 msgstr ""
+"사툴의 온기가 함께하기를, 준드리나 님. 저는 배를 만드는 오스투르라고 합니다. 제가 새로운 배를 고안했습니다. 지금까지 쓰던 배보다 "
+"작지만 훨씬 튼튼합니다. 제대로만 만든다면 이 배로 훨씬 먼 거리를 항해해 루타스의 손아귀에서 벗어날 수 있으리라 확신합니다."
 
 #. TRANSLATORS: Jundlina
 #: ../../../../data/campaigns/atl01.wmf/scripting/texts.lua:454
@@ -939,7 +947,7 @@ msgstr "축하합니다"
 msgid ""
 "You have completed this mission. You may continue playing if you wish, "
 "otherwise move on to the next mission."
-msgstr ""
+msgstr "이 임무를 완료했습니다. 원한다면 계속 플레이할 수 있고, 아니면 다음 임무로 넘어가십시오."
 
 #. TRANSLATORS: Short message title. Translate as "Lost!" if you don't have
 #. enough space.

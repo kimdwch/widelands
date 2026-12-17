@@ -313,7 +313,7 @@ msgstr "탐험은 모든 항구에서 시작할 수 있습니다. 그러면, 모
 msgid ""
 "You can check out the needed wares in the Expedition tab of your port (it "
 "will appear in the last place when you’ve started an expedition)."
-msgstr ""
+msgstr "필요한 물품은 항구의 탐험 탭에서 확인할 수 있습니다(탐험을 시작하면 맨 마지막 자리에 나타납니다)."
 
 #: ../../../../data/campaigns/tutorial03_seafaring.wmf/scripting/texts.lua:152
 msgid "Now try this out. I will tell you later what the next steps are."
@@ -475,6 +475,9 @@ msgid ""
 "requested by the port or headquarters, and once they are garrisoned there, "
 "they don't get sent away to serve other needs."
 msgstr ""
+"제대로 방어되도록 하려면, 군사 건물과 마찬가지로 군인 탭에서 두 곳 모두 원하는 방어 군인 수를 설정할 수 있습니다. 하지만 이 "
+"건물들은 동시에 창고이기도 해서 군인을 몇 명이든 수용할 수 있습니다. 원하는 수를 설정하면 항구나 본부가 방어 군인을 요청하고, 일단 "
+"그곳에 주둔한 군인은 다른 용도로 차출되지 않습니다."
 
 #: ../../../../data/campaigns/tutorial03_seafaring.wmf/scripting/texts.lua:216
 msgid ""
@@ -482,6 +485,8 @@ msgid ""
 "defenders for your ports and make building one or two military "
 "fortifications around your new colonies a priority."
 msgstr ""
+"이 지도에는 두려워할 적이 없습니다. 다른 게임에서는 항구에 방어 군인을 배치하고, 새 식민지 주변에 군사 방어 시설을 한두 개 짓는 "
+"것을 우선으로 삼아야 합니다."
 
 #: ../../../../data/campaigns/tutorial03_seafaring.wmf/scripting/texts.lua:223
 msgid "Our mission"
@@ -570,6 +575,8 @@ msgid ""
 "of cloth and is quickly constructed. A ferry yard is a medium-sized building"
 " that needs to be built close to the shore."
 msgstr ""
+"연락선은 연락선 뜰에서 만들어집니다. 노 젓는 배 한 척에는 통나무 두 개와 옷감 하나가 들며, 금방 완성됩니다. 연락선 뜰은 중형 "
+"건물이며 물가 가까이에 지어야 합니다."
 
 #: ../../../../data/campaigns/tutorial03_seafaring.wmf/scripting/texts.lua:263
 msgid "Let’s build a ferry yard close to the shore before we will continue."
@@ -719,12 +726,14 @@ msgid ""
 " worry about wasted materials, because ferry yards normally only produce "
 "them on demand, when there are unserviced waterways."
 msgstr ""
+"보다시피 연락선은 꽤 빨리 만들어지지만, 재료 낭비를 걱정할 필요는 없습니다. 연락선 뜰은 보통 운행되지 않는 물길이 있을 때만 필요에 "
+"따라 연락선을 만들기 때문입니다."
 
 #: ../../../../data/campaigns/tutorial03_seafaring.wmf/scripting/texts.lua:340
 msgid ""
 "As long as a ferry services a waterway, its lifetime is unlimited, but "
 "unemployed ferries will rot away and eventually sink."
-msgstr ""
+msgstr "연락선이 물길을 운행하는 동안에는 수명이 무제한이지만, 일하지 않는 연락선은 썩어서 결국 가라앉습니다."
 
 #: ../../../../data/campaigns/tutorial03_seafaring.wmf/scripting/texts.lua:347
 #: ../../../../data/campaigns/tutorial03_seafaring.wmf/scripting/texts.lua:349
@@ -746,4 +755,4 @@ msgid ""
 "As always, you can continue playing and practice a bit more on this map if "
 "you like, or get your captain’s license ready and try out your new skills in"
 " a real game…"
-msgstr "언제든지 이 지도에서 계속 진행하고 조금 더 연습하거나 선장 허가서를 준비해서 실제 놀이에서 새로운 기술을 시험해 볼 수 있습니다…"
+msgstr "언제든지 이 지도에서 계속 진행하고 조금 더 연습하거나 선장 허가서를 준비해서 실제 게임에서 새로운 기술을 시험해 볼 수 있습니다…"

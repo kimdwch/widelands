@@ -26,7 +26,7 @@ msgstr ""
 #: ../../../../src/wlapplication_messages.cc:52
 #, c-format
 msgid "%1$s|%2$s"
-msgstr ""
+msgstr "%1$s|%2$s"
 
 #: ../../../../src/wlapplication_messages.cc:55
 #: ../../../../src/wlapplication_messages.cc:87
@@ -41,7 +41,7 @@ msgstr "번역확인->FILENAME"
 #. punctuation marks
 #: ../../../../src/wlapplication_messages.cc:60
 msgid "last"
-msgstr ""
+msgstr "마지막"
 
 #: ../../../../src/wlapplication_messages.cc:66
 msgid "Usage:"
@@ -53,7 +53,7 @@ msgstr "와이드랜드 <option0>=<value0> ... <optionN>=<valueN>"
 
 #: ../../../../src/wlapplication_messages.cc:67
 msgid "widelands <save.wgf>/<replay.wry>"
-msgstr ""
+msgstr "widelands <save.wgf>/<replay.wry>"
 
 #: ../../../../src/wlapplication_messages.cc:69
 #: ../../../../src/wlapplication_messages.cc:71
@@ -64,26 +64,26 @@ msgstr "번역확인->DIRNAME"
 
 #: ../../../../src/wlapplication_messages.cc:69
 msgid "Options:"
-msgstr "선택사항:"
+msgstr "옵션:"
 
 #: ../../../../src/wlapplication_messages.cc:70
 msgid "Use the specified directory for the Widelands data files."
-msgstr ""
+msgstr "지정한 디렉토리를 와이드랜드 데이터 파일 위치로 사용합니다."
 
 #: ../../../../src/wlapplication_messages.cc:72
 #, c-format
 msgid ""
 "Use the specified directory for Widelands config files, savegames, and "
 "replays. Default is `%s`."
-msgstr ""
+msgstr "지정한 디렉토리를 와이드랜드 설정 파일, 저장된 게임, 다시보기 위치로 사용합니다. 기본값은 `%s`입니다."
 
 #: ../../../../src/wlapplication_messages.cc:77
 msgid "Use the specified directory for the Widelands locale files."
-msgstr ""
+msgstr "지정한 디렉토리를 와이드랜드 로캘 파일 위치로 사용합니다."
 
 #: ../../../../src/wlapplication_messages.cc:81
 msgid "Use the specified locale."
-msgstr ""
+msgstr "지정한 로캘을 사용합니다."
 
 #. * TRANSLATORS: The … is not used on purpose to increase readability on
 #. monospaced terminals
@@ -95,18 +95,18 @@ msgstr "[de_DE|sv_SE|...]"
 msgid ""
 "Do not check whether the data directory to use is compatible with this "
 "Widelands version."
-msgstr ""
+msgstr "사용할 데이터 디렉토리가 이 와이드랜드 버전과 호환되는지 확인하지 않습니다."
 
 #: ../../../../src/wlapplication_messages.cc:88
 #, c-format
 msgid ""
 "Create a new game directly with the settings configured in the given file. "
 "An example can be found in `%s`."
-msgstr ""
+msgstr "주어진 파일에 설정된 내용으로 바로 새 게임을 만듭니다. 예제는 `%s`에 있습니다."
 
 #: ../../../../src/wlapplication_messages.cc:93
 msgid "Start the map `FILENAME` directly as a singleplayer scenario."
-msgstr ""
+msgstr "지도 `FILENAME`을 싱글 플레이 시나리오로 바로 시작합니다."
 
 #. * TRANSLATORS: %1 is translation for FILENAME,
 #. %2 is translation for "last" for last used file
@@ -114,7 +114,7 @@ msgstr ""
 #, c-format
 msgid ""
 "Load the savegame `%1$s` directly or the last saved game if `=%2$s` is used."
-msgstr ""
+msgstr "저장된 게임 `%1$s`을 바로 불러오거나, `=%2$s`를 쓰면 마지막으로 저장된 게임을 불러옵니다."
 
 #. * TRANSLATORS: %1 is translation for FILENAME,
 #. %2 is translation for "last" for last used file
@@ -122,7 +122,7 @@ msgstr ""
 #, c-format
 msgid ""
 "Load the replay `%1$s` directly or the last saved replay if `=%2$s` is used."
-msgstr ""
+msgstr "다시보기 `%1$s`을 바로 불러오거나, `=%2$s`를 쓰면 마지막으로 저장된 다시보기를 불러옵니다."
 
 #. * TRANSLATORS: %1 is translation for FILENAME,
 #. %2 is translation for "last" for last used file
@@ -133,12 +133,15 @@ msgid ""
 "load the map `FILENAME` in the editor or `=%2$s` to load the last edited "
 "map."
 msgstr ""
+"와이드랜드 지도 편집기를 바로 시작합니다. `=%1$s`를 붙이면 지도 `FILENAME`을 편집기에서 바로 불러오고, `=%2$s`를 "
+"붙이면 마지막으로 편집한 지도를 불러옵니다."
 
 #: ../../../../src/wlapplication_messages.cc:114
 msgid ""
 "Run the given Lua script after initialization. Only valid with --scenario, "
 "--loadgame, or --editor."
 msgstr ""
+"초기화 후 지정한 Lua 스크립트를 실행합니다. --scenario, --loadgame, --editor와 함께 쓸 때만 유효합니다."
 
 #. * TRANSLATORS: A placeholder for a numerical value
 #: ../../../../src/wlapplication_messages.cc:120
@@ -158,15 +161,15 @@ msgstr "번역확인->n"
 #. * TRANSLATORS: `n` references a numerical placeholder
 #: ../../../../src/wlapplication_messages.cc:122
 msgid "Start the scenario with difficulty `n`. Only valid with --scenario."
-msgstr ""
+msgstr "난이도 `n`으로 시나리오를 시작합니다. --scenario와 함께 쓸 때만 유효합니다."
 
 #: ../../../../src/wlapplication_messages.cc:124
 msgid "Start the game with sound disabled."
-msgstr ""
+msgstr "소리를 끈 상태로 게임을 시작합니다."
 
 #: ../../../../src/wlapplication_messages.cc:125
 msgid "Start the game with shuffle mode for playback of songs"
-msgstr ""
+msgstr "곡을 무작위 재생 모드로 재생하며 게임을 시작합니다"
 
 #. * TRANSLATORS: You may translate true/false, also as on/off or yes/no, but
 #. * TRANSLATORS: it HAS TO BE CONSISTENT with the translation in the
@@ -186,79 +189,82 @@ msgstr "[true*|false]"
 
 #: ../../../../src/wlapplication_messages.cc:130
 msgid "Play the intro music at startup and show splash image until it ends."
-msgstr ""
+msgstr "시작할 때 인트로 음악을 재생하고, 음악이 끝날 때까지 시작 화면 이미지를 표시합니다."
 
 #: ../../../../src/wlapplication_messages.cc:131
 msgid "Force Widelands to crash when a Lua error occurs."
-msgstr ""
+msgstr "Lua 오류가 발생하면 와이드랜드를 강제로 크래시시킵니다."
 
 #: ../../../../src/wlapplication_messages.cc:133
 msgid ""
 "Force Widelands to crash when a game or the editor terminates with an error."
-msgstr ""
+msgstr "게임이나 편집기가 오류로 끝나면 와이드랜드를 강제로 크래시시킵니다."
 
 #. * TRANSLATORS: Placeholder for a time value in seconds
 #: ../../../../src/wlapplication_messages.cc:136
 msgid "<seconds>"
-msgstr ""
+msgstr "<초>"
 
 #: ../../../../src/wlapplication_messages.cc:137
 msgid ""
 "Automatically close modal message boxes after the given number of seconds "
 "time."
-msgstr ""
+msgstr "모달 메시지 상자를 주어진 시간(초)이 지나면 자동으로 닫습니다."
 
 #: ../../../../src/wlapplication_messages.cc:138
 msgid "Delete replays automatically after `n` weeks."
-msgstr ""
+msgstr "다시보기를 `n`주 후에 자동으로 삭제합니다."
 
 #: ../../../../src/wlapplication_messages.cc:140
 msgid ""
 "Enable AI training mode. See https://www.widelands.org/wiki/Ai%20Training/ "
 "for a full description of the AI training logic."
 msgstr ""
+"AI 훈련 모드를 켭니다. AI 훈련 로직에 대한 자세한 설명은 "
+"https://www.widelands.org/wiki/Ai%20Training/ 을 참고하십시오."
 
 #: ../../../../src/wlapplication_messages.cc:144
 msgid ""
 "Constantly adjust the game speed automatically depending on AI delay. Only "
 "to be used for AI testing or training (in conjunction with --ai_training)."
 msgstr ""
+"AI 지연에 따라 게임 속도를 계속 자동으로 조절합니다. AI 테스트나 훈련용으로만 사용하십시오(--ai_training과 함께 사용)."
 
 #: ../../../../src/wlapplication_messages.cc:149
 msgid "Enable the Script Console and Cheating Mode."
-msgstr ""
+msgstr "스크립트 콘솔과 치트 모드를 켭니다."
 
 #: ../../../../src/wlapplication_messages.cc:151
 msgid "Game options:"
-msgstr "놀이 선택사항:"
+msgstr "게임 옵션:"
 
 #: ../../../../src/wlapplication_messages.cc:151
 msgid "Note: New values will be written to the config file."
-msgstr ""
+msgstr "참고: 새 값은 설정 파일에 기록됩니다."
 
 #. * TRANSLATORS: `n` references a numerical placeholder
 #: ../../../../src/wlapplication_messages.cc:157
 msgid "Automatically save each `n` minutes."
-msgstr ""
+msgstr "`n`분마다 자동 저장합니다."
 
 #. * TRANSLATORS: `n` references a numerical placeholder
 #: ../../../../src/wlapplication_messages.cc:160
 msgid "Use `n` files for rolling autosaves."
-msgstr ""
+msgstr "순환 자동 저장에 파일 `n`개를 사용합니다."
 
 #: ../../../../src/wlapplication_messages.cc:162
 msgid ""
 "Do not create an autosave when the user has been inactive since the last "
 "autosave."
-msgstr ""
+msgstr "마지막 자동 저장 이후 사용자 입력이 없었으면 자동 저장을 하지 않습니다."
 
 #: ../../../../src/wlapplication_messages.cc:164
 msgid "Do not save files as binary zip archives."
-msgstr ""
+msgstr "파일을 바이너리 zip 압축 파일로 저장하지 않습니다."
 
 #: ../../../../src/wlapplication_messages.cc:165
 msgid "Save files as binary zip archives."
-msgstr ""
+msgstr "파일을 바이너리 zip 압축 파일로 저장합니다."
 
 #. * TRANSLATORS: You may translate true/false, also as on/off or yes/no, but
 #. * TRANSLATORS: it HAS TO BE CONSISTENT with the translation in the
@@ -278,30 +284,30 @@ msgstr "[true|false*]"
 
 #: ../../../../src/wlapplication_messages.cc:171
 msgid "Whether to save the history of sent chat messages to a file."
-msgstr ""
+msgstr "보낸 채팅 메시지 기록을 파일로 저장할지 정합니다."
 
 #: ../../../../src/wlapplication_messages.cc:173
 msgid "Show filenames in the replay screen."
-msgstr ""
+msgstr "다시보기 화면에 파일 이름을 표시합니다."
 
 #: ../../../../src/wlapplication_messages.cc:175
 msgid ""
 "Whether a warning should be shown in the editor if there are too many "
 "players."
-msgstr ""
+msgstr "플레이어가 너무 많을 때 편집기에서 경고를 표시할지 정합니다."
 
 #. * TRANSLATORS: `n` references a numerical placeholder
 #: ../../../../src/wlapplication_messages.cc:179
 msgid "Pause the game after `n` minutes of user inactivity."
-msgstr ""
+msgstr "사용자 입력이 `n`분 동안 없으면 게임을 일시정지합니다."
 
 #: ../../../../src/wlapplication_messages.cc:181
 msgid "Start building a road after placing a flag."
-msgstr ""
+msgstr "깃발을 놓은 뒤 바로 땅길 건설을 시작합니다."
 
 #: ../../../../src/wlapplication_messages.cc:185
 msgid "Bitmask of display flags to set for new games."
-msgstr ""
+msgstr "새 게임에 설정할 표시 플래그의 비트마스크입니다."
 
 #. * TRANSLATORS: The … character is not used on purpose to increase
 #. readability on monospaced
@@ -318,35 +324,35 @@ msgstr "[...]"
 
 #: ../../../../src/wlapplication_messages.cc:195
 msgid "Scroll when the mouse cursor is near the screen edge."
-msgstr ""
+msgstr "마우스 커서가 화면 가장자리에 가까워지면 화면을 스크롤합니다."
 
 #: ../../../../src/wlapplication_messages.cc:197
 msgid "Invert click-and-drag map movement direction."
-msgstr ""
+msgstr "클릭 후 끌어서 지도를 움직일 때 이동 방향을 반대로 합니다."
 
 #: ../../../../src/wlapplication_messages.cc:199
 msgid "Allow diagonal scrolling with the numeric keypad."
-msgstr ""
+msgstr "숫자 키패드로 대각선 스크롤을 할 수 있게 합니다."
 
 #: ../../../../src/wlapplication_messages.cc:200
 msgid "Display system time in the info panel."
-msgstr ""
+msgstr "정보 판에 시스템 시간을 표시합니다."
 
 #: ../../../../src/wlapplication_messages.cc:201
 msgid "Use single watchwindow mode."
-msgstr ""
+msgstr "단일 주시 창 모드를 사용합니다."
 
 #: ../../../../src/wlapplication_messages.cc:203
 msgid "Show in-game chat with transparent background."
-msgstr ""
+msgstr "게임 중 채팅을 투명한 배경으로 표시합니다."
 
 #: ../../../../src/wlapplication_messages.cc:204
 msgid "Bitmask to set the toolbar location and mode."
-msgstr ""
+msgstr "도구 모음의 위치와 모드를 설정하는 비트마스크입니다."
 
 #: ../../../../src/wlapplication_messages.cc:205
 msgid "Default pagesize for paginated structures."
-msgstr ""
+msgstr "여러 페이지로 나뉜 목록의 기본 페이지 크기입니다."
 
 #: ../../../../src/wlapplication_messages.cc:207
 msgid "Networking:"
@@ -358,36 +364,36 @@ msgstr "URI"
 
 #: ../../../../src/wlapplication_messages.cc:208
 msgid "Connect to a different metaserver for internet gaming."
-msgstr ""
+msgstr "인터넷 게임용으로 다른 메타서버에 접속합니다."
 
 #. * TRANSLATORS: `n` references a numerical placeholder
 #: ../../../../src/wlapplication_messages.cc:211
 msgid "Port number `n` of the metaserver for internet gaming."
-msgstr ""
+msgstr "인터넷 게임용 메타서버의 포트 번호 `n`입니다."
 
 #: ../../../../src/wlapplication_messages.cc:212
 msgid "The name of the last hosted game."
-msgstr ""
+msgstr "마지막으로 호스트한 게임의 이름입니다."
 
 #: ../../../../src/wlapplication_messages.cc:213
 msgid "The nickname used for LAN and online games."
-msgstr ""
+msgstr "LAN 및 온라인 게임에서 쓰는 별명입니다."
 
 #: ../../../../src/wlapplication_messages.cc:214
 msgid "Name of map author."
-msgstr ""
+msgstr "지도 제작자 이름입니다."
 
 #: ../../../../src/wlapplication_messages.cc:215
 msgid "The last host connected to."
-msgstr ""
+msgstr "마지막으로 접속한 호스트입니다."
 
 #: ../../../../src/wlapplication_messages.cc:217
 msgid "Whether the used metaserver login is for a registered user."
-msgstr ""
+msgstr "사용 중인 메타서버 로그인이 등록된 사용자의 것인지 여부입니다."
 
 #: ../../../../src/wlapplication_messages.cc:218
 msgid "The hashed password for online logins."
-msgstr ""
+msgstr "온라인 로그인용으로 해시된 비밀번호입니다."
 
 #: ../../../../src/wlapplication_messages.cc:219
 msgid "IP"
@@ -395,11 +401,11 @@ msgstr "아이피"
 
 #: ../../../../src/wlapplication_messages.cc:220
 msgid "Connect to a different server address from the add-ons manager."
-msgstr ""
+msgstr "추가 기능 관리자가 다른 서버 주소로 접속하게 합니다."
 
 #: ../../../../src/wlapplication_messages.cc:222
 msgid "Connect to a different server port from the add-ons manager."
-msgstr ""
+msgstr "추가 기능 관리자가 다른 서버 포트로 접속하게 합니다."
 
 #. * TRANSLATORS: A syncstream is a synchronization stream. Syncstreams are
 #. used in
@@ -408,19 +414,19 @@ msgstr ""
 #. players.
 #: ../../../../src/wlapplication_messages.cc:228
 msgid "Create syncstream dump files to help debug network games."
-msgstr ""
+msgstr "네트워크 게임 디버그에 도움이 되도록 동기화 스트림(syncstream) 덤프 파일을 만듭니다."
 
 #: ../../../../src/wlapplication_messages.cc:231
 msgid "Graphic options:"
-msgstr "그래픽 선택사항:"
+msgstr "그래픽 옵션:"
 
 #: ../../../../src/wlapplication_messages.cc:231
 msgid "Use the whole display for the game screen."
-msgstr ""
+msgstr "화면 전체를 게임 화면으로 사용합니다."
 
 #: ../../../../src/wlapplication_messages.cc:233
 msgid "Start the game in a maximized window."
-msgstr ""
+msgstr "최대화된 창으로 게임을 시작합니다."
 
 #. * TRANSLATORS: A placeholder for window width
 #: ../../../../src/wlapplication_messages.cc:236
@@ -430,7 +436,7 @@ msgstr "x"
 #. * TRANSLATORS: `x` references a window width placeholder
 #: ../../../../src/wlapplication_messages.cc:238
 msgid "Width `x` of the window in pixel."
-msgstr ""
+msgstr "창의 너비 `x`(픽셀 단위)입니다."
 
 #. * TRANSLATORS: A placeholder for window height
 #: ../../../../src/wlapplication_messages.cc:241
@@ -440,7 +446,7 @@ msgstr "y"
 #. * TRANSLATORS: `y` references a window height placeholder
 #: ../../../../src/wlapplication_messages.cc:243
 msgid "Height `y` of the window in pixel."
-msgstr ""
+msgstr "창의 높이 `y`(픽셀 단위)입니다."
 
 #: ../../../../src/wlapplication_messages.cc:245
 msgid ""
@@ -448,50 +454,52 @@ msgid ""
 "cursor doesn't appear right, or if you want it to be visible in screenshots "
 "or screencasts."
 msgstr ""
+"마우스 커서를 시스템이 그리게 할지 정합니다. 커서가 제대로 표시되지 않거나, 스크린샷이나 화면 녹화에 커서가 보이게 하고 싶을 때만 "
+"끄십시오."
 
 #: ../../../../src/wlapplication_messages.cc:248
 msgid "Whether to use sticky tooltips."
-msgstr ""
+msgstr "고정 툴팁을 사용할지 정합니다."
 
 #: ../../../../src/wlapplication_messages.cc:251
 msgid ""
 "The path to the active UI theme, relative to the Widelands home directory."
-msgstr ""
+msgstr "사용 중인 UI 테마의 경로입니다. 와이드랜드 홈 디렉토리 기준 상대 경로로 지정합니다."
 
 #: ../../../../src/wlapplication_messages.cc:253
 msgid "Options for the internal window manager:"
-msgstr "내부 창 관리자 선택사항:"
+msgstr "내부 창 관리자 옵션:"
 
 #: ../../../../src/wlapplication_messages.cc:254
 msgid "Whether automatic map movements should be animated."
-msgstr ""
+msgstr "자동으로 지도를 이동할 때 애니메이션을 적용할지 정합니다."
 
 #. * TRANSLATORS: `n` references a numerical placeholder
 #: ../../../../src/wlapplication_messages.cc:257
 msgid ""
 "Move a window to the edge of the screen when the edge of the window comes "
 "within a distance `n` from the edge of the screen."
-msgstr ""
+msgstr "창 가장자리가 화면 가장자리에서 `n` 거리 안으로 들어오면 창을 화면 가장자리에 붙입니다."
 
 #: ../../../../src/wlapplication_messages.cc:261
 msgid ""
 "Eliminate a window’s border towards the edge of the screen when the edge of "
 "the window is next to the edge of the screen."
-msgstr ""
+msgstr "창 가장자리가 화면 가장자리에 닿아 있으면 화면 가장자리 쪽 창 테두리를 없앱니다."
 
 #. * TRANSLATORS: `n` references a numerical placeholder
 #: ../../../../src/wlapplication_messages.cc:267
 msgid ""
 "Move a window to the edge of the panel when the edge of the window comes "
 "within a distance of `n` from the edge of the panel."
-msgstr ""
+msgstr "창 가장자리가 패널 가장자리에서 `n` 거리 안으로 들어오면 창을 패널 가장자리에 붙입니다."
 
 #. * TRANSLATORS: `n` references a numerical placeholder
 #: ../../../../src/wlapplication_messages.cc:272
 msgid ""
 "The factor by which to fractionally scale the Widelands user interface, in "
 "quarters."
-msgstr ""
+msgstr "와이드랜드 UI 크기를 세밀하게 조절하는 배율로, 4분의 1 단위로 지정합니다."
 
 #: ../../../../src/wlapplication_messages.cc:275
 msgid "Enable verbose debug messages"
@@ -509,19 +517,19 @@ msgstr "번역된 모든 문자열을 인쇄합니다. 이것은 국제화(번�
 
 #: ../../../../src/wlapplication_messages.cc:280
 msgid "Only print version and exit."
-msgstr ""
+msgstr "버전만 출력하고 종료합니다."
 
 #: ../../../../src/wlapplication_messages.cc:281
 msgid "Show this help."
-msgstr ""
+msgstr "이 도움말을 표시합니다."
 
 #: ../../../../src/wlapplication_messages.cc:282
 msgid "Show this help with all available config options."
-msgstr ""
+msgstr "사용 가능한 모든 설정 옵션과 함께 이 도움말을 표시합니다."
 
 #: ../../../../src/wlapplication_messages.cc:283
 msgid "<save.wgf>/<replay.wry>"
-msgstr ""
+msgstr "<save.wgf> 또는 <replay.wry>"
 
 #: ../../../../src/wlapplication_messages.cc:284
 msgid ""
@@ -529,12 +537,14 @@ msgid ""
 "extension association. Does not work with other options. Also see "
 "--loadgame/--replay."
 msgstr ""
+"주어진 저장된 게임이나 다시보기를 바로 불러옵니다. .wgf/.wry 파일 확장자 연결에 유용합니다. 다른 옵션과는 함께 쓸 수 "
+"없습니다. --loadgame/--replay 도 참고하십시오."
 
 #. * TRANSLATORS: %s = version information
 #: ../../../../src/wlapplication_messages.cc:319
 #, c-format
 msgid "This is Widelands version %s"
-msgstr ""
+msgstr "와이드랜드 버전 %s"
 
 #: ../../../../src/wlapplication_messages.cc:377
 msgid ""

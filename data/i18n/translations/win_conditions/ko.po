@@ -117,7 +117,7 @@ msgstr "수집가"
 msgid ""
 "You get points for precious wares in your warehouses. The player with the "
 "highest score after %s wins the game."
-msgstr ""
+msgstr "창고에 있는 귀중한 물품에 따라 점수를 얻습니다. %s 후에 점수가 가장 높은 플레이어가 승리합니다."
 
 #. TRANSLATORS: Will be inserted into "The player with the highest score after
 #. %s wins the game."
@@ -128,7 +128,7 @@ msgstr ""
 #: ../../../../data/scripting/win_conditions/territorial_time.lua:32
 #: ../../../../data/scripting/win_conditions/wood_gnome.lua:23
 msgid "the configured time limit"
-msgstr ""
+msgstr "설정된 제한 시간"
 
 #: ../../../../data/scripting/win_conditions/collectors.lua:28
 msgid "Points"
@@ -239,7 +239,7 @@ msgid ""
 "winner will be the player or the team that is able to keep that area for at "
 "least 20 minutes. If the peaceful mode is selected, the game ends if one "
 "player has more land than any other player could gain."
-msgstr "각 선수나 편은 지도 영역의 절반 이상을 얻으려고 합니다. 우승자는 최소 20분 동안 해당 지역을 유지할 수 있는 선수 또는 편이 될것입니다. 평화 모드를 선택하면 한 선수가 다른 선수가  얻을 수있는 것보다 더 많은 땅를 가지고 있으면 놀이는 끝납니다."
+msgstr "각 플레이어나 편은 지도 영역의 절반 이상을 얻으려고 합니다. 우승자는 최소 20분 동안 해당 지역을 유지할 수 있는 플레이어 또는 편이 될것입니다. 평화 모드를 선택하면 한 플레이어가 다른 플레이어가  얻을 수있는 것보다 더 많은 땅를 가지고 있으면 게임은 끝납니다."
 
 #: ../../../../data/scripting/win_conditions/territorial_lord.lua:58
 msgid "Currently no faction owns more than half of the map’s area."
@@ -258,11 +258,14 @@ msgid ""
 "comes first. If the peaceful mode is selected, the game ends if one player "
 "has more land than any other player could gain."
 msgstr ""
+"각 플레이어나 팀은 지도 면적의 절반 이상을 차지하려고 합니다. 그 영토를 20분 이상 지켜 낸 플레이어나 팀, 또는 %s 후에 영토가 "
+"가장 넓은 쪽 중 먼저 조건을 달성한 쪽이 승리합니다. 평화 모드를 선택하면, 한 플레이어의 땅이 다른 어떤 플레이어도 따라잡을 수 "
+"없을 만큼 넓어졌을 때 게임이 끝납니다."
 
 #: ../../../../data/scripting/win_conditions/win_condition_functions.lua:357
 msgid "%1% day"
 msgid_plural "%1% days"
-msgstr[0] ""
+msgstr[0] "%1%일"
 
 #: ../../../../data/scripting/win_conditions/win_condition_functions.lua:358
 msgid "%1% hour"
@@ -277,7 +280,7 @@ msgstr[0] "%1% 분"
 #. TRANSLATORS: 1 day, 12 hours, and 30 minutes
 #: ../../../../data/scripting/win_conditions/win_condition_functions.lua:364
 msgid "%1$s, %2$s, and %3$s"
-msgstr ""
+msgstr "%1$s %2$s %3$s"
 
 #. TRANSLATORS: "2 hours and 30 minutes" or "2 days and 12 hours" or "2 days
 #. and 30 minutes"
@@ -346,6 +349,8 @@ msgid ""
 "your territory than any other player. The game will end after %s. The one "
 "with the most trees at that point will win the game."
 msgstr ""
+"숲 요정인 당신은 울창한 숲을 좋아합니다. 다른 어떤 플레이어보다 영토에 나무를 많이 가지는 것이 목표입니다. 게임은 %s 후에 "
+"끝나며, 그때 나무가 가장 많은 플레이어가 승리합니다."
 
 #: ../../../../data/scripting/win_conditions/wood_gnome.lua:28
 msgid "Trees owned"
@@ -378,4 +383,4 @@ msgstr "승자는 %2$s 을 보유한 %1$s 입니다."
 #: ../../../../data/scripting/win_conditions/wood_gnome.lua:101
 #, lua-format
 msgid "The winners had %s."
-msgstr ""
+msgstr "승자가 가진 나무: %s"

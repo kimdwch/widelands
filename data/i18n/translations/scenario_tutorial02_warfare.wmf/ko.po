@@ -113,6 +113,8 @@ msgid ""
 "attacker with an attack value of 3500 points hits a Barbarian soldier, the "
 "Barbarian will lose 3500×%2%%% = %3% health."
 msgstr ""
+"방어력은 공격 수치에서 빼는 비율입니다. 야만인은 이 능력을 훈련할 수 없어서 방어력 레벨이 항상 0이며, 이는 피해가 항상 %1%%% "
+"줄어든다는 뜻입니다. 공격 수치가 3500인 공격자가 야만인 군인을 치면, 그 야만인은 3500×%2%%% = %3%의 체력을 잃습니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:49
 msgid "Evade:"
@@ -177,7 +179,7 @@ msgstr "전투 경기장은 건설하십시오. 대형 건물입니다."
 msgid ""
 "Since the construction will take some time, you can change the game speed "
 "using %1$s and %2$s."
-msgstr "공사에 시간이 걸리기 때문에, %1$s 과 %2$s 를 사용하여 놀이 속도를 변경할 수 있습니다."
+msgstr "공사에 시간이 걸리기 때문에, %1$s 과 %2$s 를 사용하여 게임 속도를 변경할 수 있습니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:85
 msgid "The Battle Arena Has Been Constructed"
@@ -355,7 +357,7 @@ msgstr "우선, 그는 정찰 여행에 약간의 음식을 가져가야 합니�
 msgid ""
 "When provided with food, he will walk randomly around the area. You should "
 "follow his movement before fog of war hides what he saw."
-msgstr "음식이 제공되면, 그는 그 지역을 아무곳이나 돌아다닐 것입니다. 전쟁의 안개가 그가 본 것을 감추기 전에 당신은 그의 움직임을 따라야 합니다."
+msgstr "음식이 제공되면, 그는 그 지역을 무작위로 돌아다닐 것입니다. 전쟁의 안개가 그가 본 것을 감추기 전에 당신은 그의 움직임을 따라야 합니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:165
 msgid "Scout"
@@ -406,7 +408,7 @@ msgstr "영웅들과 신병들"
 msgid ""
 "While we wait for our soldiers to start their training, let me tell you what"
 " we can do with them."
-msgstr ""
+msgstr "군인들이 훈련을 시작하기를 기다리는 동안, 군인들로 무엇을 할 수 있는지 알려 드리겠습니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:191
 msgid ""
@@ -458,12 +460,14 @@ msgid ""
 "Let me also describe what the numbers in the status string mean. This string"
 " can contain an arrow and up to three numbers, e.g. ‘↑ 1 (+5) soldier (+2)’."
 msgstr ""
+"상태 문자열의 숫자가 무엇을 뜻하는지도 설명해 드리겠습니다. 이 문자열에는 화살표 하나와 숫자가 최대 세 개까지 들어갈 수 있습니다. "
+"예: ‘↑ 1 (+5) 군인 (+2)’."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:205
 msgid ""
 "The arrow shows whether the building is set to prefer heroes (upwards arrow)"
 " or rookies (downwards arrow)."
-msgstr ""
+msgstr "화살표는 건물이 영웅을 선호하는지(위쪽 화살표), 신병을 선호하는지(아래쪽 화살표)를 나타냅니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:206
 msgid ""
@@ -488,36 +492,36 @@ msgstr "세번째 숫자는 사라진 군인들을 표시합니다. 8 명의 군
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:215
 msgid "Send some heroes to the sentry"
-msgstr ""
+msgstr "초소에 영웅 보내기"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:217
 msgid "Try it for yourself"
-msgstr ""
+msgstr "직접 해 보기"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:225
 msgid "Reinforcements"
-msgstr ""
+msgstr "증원"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:227
 msgid "Send heroes to the south-eastern sentry"
-msgstr ""
+msgstr "남동쪽 초소에 영웅 보내기"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:228
 msgid ""
 "Set the preference of the south-eastern sentry to heroes and watch as the "
 "replacements arrive."
-msgstr ""
+msgstr "남동쪽 초소의 선호 설정을 영웅으로 바꾸고 교체 인원이 도착하는 것을 지켜보십시오."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:229
 msgid ""
 "You can also use this opportunity to experiment with the heroes/rookies "
 "preference and the capacity in the other military buildings too."
-msgstr ""
+msgstr "이 기회에 다른 군사 건물에서도 영웅/신병 선호 설정과 주둔 수를 이것저것 바꿔 보셔도 좋습니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:235
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:237
 msgid "Soldiers in the headquarters"
-msgstr ""
+msgstr "본부의 군인"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:238
 msgid ""
@@ -527,6 +531,8 @@ msgid ""
 "difference too: you can’t start an attack with the soldiers in your "
 "headquarters."
 msgstr ""
+"본부에도 군사 건물의 기능이 일부 있습니다. 주변 땅을 점령하고, 적이 본부를 직접 공격할 수 있으며, 공격받으면 안에 있는 군인들이 "
+"본부와 그 주변을 방어합니다. 반면 다른 점도 있습니다. 본부에 있는 군인들로는 공격을 시작할 수 없습니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:239
 msgid ""
@@ -535,11 +541,13 @@ msgid ""
 " defense. Soldiers stored in plain warehouses don’t participate in any "
 "fighting, and plain warehouses can’t be attacked directly."
 msgstr ""
+"본부의 이러한 군사적 기능은 일반 창고와 크게 다른 점입니다. 일반 창고는 땅을 점령하지 않으며, 방어하려면 근처에 군사 건물이 있어야 "
+"합니다. 일반 창고에 있는 군인은 전투에 참여하지 않으며, 일반 창고는 직접 공격받지 않습니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:247
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:249
 msgid "Soldier settings of the headquarters"
-msgstr ""
+msgstr "본부의 군인 설정"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:250
 msgid ""
@@ -551,6 +559,9 @@ msgid ""
 "headquarters will only let surplus soldiers be sent to other buildings, but "
 "not soldiers from the assigned garrison."
 msgstr ""
+"본부에 있는 군인은 모두 본부 방어를 돕지만, 본부에 영구히 배치된 것은 아니어서 군사 건물에 군인이 필요하면 언제든 그쪽으로 보내질 "
+"수 있습니다. 다행히 군사 건물의 군인 주둔 수와 선호 설정을 정하는 것과 같은 방법으로, 본부 방어에도 일부 군인을 배정할 수 "
+"있습니다. 그렇게 하면 본부는 배정된 수비대는 내보내지 않고 남는 군인만 다른 건물로 보냅니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:251
 msgid ""
@@ -562,6 +573,9 @@ msgid ""
 " information as military sites in the status. Surplus soldiers are never "
 "shown in the status."
 msgstr ""
+"상태 표시를 보면 창고에는 아무것도 표시되지 않지만, 본부에는 처음에 ‘—’ 기호가 있는 것을 볼 수 있습니다. 이는 본부를 지킬 "
+"수비대가 정해져 있지 않다는 뜻입니다. 물론 그래도 본부에 군인이 보관되어 있을 수는 있습니다. 원하는 군인 수를 0보다 크게 올리면, "
+"본부도 군사 건물처럼 상태 표시에 군인 정보를 보여 줍니다. 남는 군인은 상태 표시에 나타나지 않습니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:252
 msgid ""
@@ -569,19 +583,21 @@ msgid ""
 "headquarters window. This tab also shows you the number of present soldiers "
 "of each possible training level combination."
 msgstr ""
+"본부 창의 세 번째(마지막) 탭에서 군인 설정을 확인하고 바꿀 수 있습니다. 이 탭에서는 가능한 훈련 레벨 조합별로 현재 있는 군인 "
+"수도 볼 수 있습니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:259
 msgid "We need guards in our headquarters!"
-msgstr ""
+msgstr "본부에 경비병이 필요합니다!"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:261
 msgid "Bring some soldiers to the headquarters"
-msgstr ""
+msgstr "본부로 군인 데려오기"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:262
 msgid ""
 "Set the soldier capacity of the headquarters to 5 and watch them arrive."
-msgstr ""
+msgstr "본부의 군인 주둔 수를 5로 설정하고 군인들이 도착하는 것을 지켜보십시오."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:268
 msgid "Dismantle your sentry"
@@ -598,6 +614,8 @@ msgid ""
 "attacked). If you want to have your soldier elsewhere, you will have to "
 "dismantle or burn down the building."
 msgstr ""
+"군사 건물에서는 군인 수를 1명까지만 줄일 수 있습니다. 건물의 마지막 군인은 (건물이 공격받지 않는 한) 절대 밖으로 나오지 "
+"않습니다. 그 군인을 다른 곳에 두고 싶다면 건물을 해체하거나 불태워야 합니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:272
 msgid ""
@@ -643,13 +661,13 @@ msgstr "장벽 옆에 있는, 북서쪽의 초소를 해체하십시오."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:294
 msgid "Soldiers dismissed"
-msgstr ""
+msgstr "군인 철수"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:295
 msgid ""
 "Well done. Now you know how to draw back your soldiers from the places where"
 " you don’t need them."
-msgstr ""
+msgstr "잘하셨습니다. 이제 필요 없는 곳에서 군인을 철수시키는 방법을 알게 되었습니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:302
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:317
@@ -664,7 +682,7 @@ msgstr "건물 향상하기"
 msgid ""
 "Now that you have started training your soldiers, it is time to tell you how"
 " to reinforce your front line."
-msgstr ""
+msgstr "군인 훈련을 시작했으니, 이제 전선을 강화하는 방법을 알려 드릴 차례입니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:306
 msgid ""
@@ -708,17 +726,17 @@ msgstr "성채는 12명의 군인들을 수용할 수 있는, 야만인들이 �
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:327
 msgid "Training preferences: Introduction"
-msgstr ""
+msgstr "훈련 선호 설정: 소개"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:329
 msgid "Training site preferences"
-msgstr ""
+msgstr "훈련 시설 선호 설정"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:330
 msgid ""
 "While the citadel is getting built, let me tell you about the soldier "
 "preference setting of trainingsites."
-msgstr ""
+msgstr "성채가 지어지는 동안 훈련 시설의 군인 선호 설정에 대해 알려 드리겠습니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:331
 msgid ""
@@ -734,6 +752,11 @@ msgid ""
 " train some other soldiers who are in a warehouse. You can also send "
 "soldiers away by clicking on them."
 msgstr ""
+"군사 건물처럼 훈련 시설에서도 군인을 관리할 수 있습니다. 다만 군인 설정은 훈련 시설 창의 세 번째(마지막) 탭에 있습니다. 선호 "
+"설정의 작동 방식은 조금 다릅니다. 빈자리가 있으면 군사 건물처럼 선호 설정에 따라 더 강하거나 약한 군인이 그 자리를 채우지만, 훈련 "
+"시설은 군인을 훈련할 수 있는 동안에는 자동으로 교체하지 않습니다. 군인이 그 시설에서 훈련할 수 있는 최고 레벨에 도달하거나, 시설에 "
+"현재 있는 군인 누구도 훈련시킬 물품이 한동안 없지만 창고에 있는 다른 군인은 훈련시킬 물품이 있으면 군인을 내보냅니다. 군인을 "
+"클릭해서 직접 내보낼 수도 있습니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:332
 msgid ""
@@ -744,18 +767,21 @@ msgid ""
 "training level will be tried in turn, and the first soldier who needs it "
 "will be trained, regardless of his relative strength."
 msgstr ""
+"또 다른 차이는 군인 선호 설정이 훈련 순서도 결정한다는 점입니다. 영웅이나 신병으로 설정하면, 다음 레벨에 필요한 물품이 건물에 모두 "
+"갖춰진 군인 중 가장 강하거나 가장 약한 군인이 먼저 훈련받습니다. 선호 설정을 하지 않으면 각 훈련 레벨을 차례대로 시도하며, "
+"상대적인 강함과 상관없이 그 훈련이 필요한 첫 번째 군인이 훈련받습니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:339
 msgid "Training preferences: Watch the effect"
-msgstr ""
+msgstr "훈련 선호 설정: 효과 지켜보기"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:341
 msgid "A little demonstration"
-msgstr ""
+msgstr "간단한 시연"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:342
 msgid "Let me show you what this means."
-msgstr ""
+msgstr "이게 무슨 뜻인지 보여 드리겠습니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:343
 msgid ""
@@ -764,13 +790,15 @@ msgid ""
 " heroes in both if you haven’t changed it earlier. If you did, please set it"
 " back to heroes."
 msgstr ""
+"먼저 전투 경기장과 훈련소의 창을 모두 열고, 두 창에서 각각 군인 탭을 선택하십시오. 앞서 바꾸지 않았다면 두 건물 모두 선호 설정이 "
+"영웅으로 되어 있을 것입니다. 바꾸셨다면 다시 영웅으로 설정해 주십시오."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:344
 #, lua-format
 msgid ""
 "It may be easier to see the changes in the Soldier Statistics window. You "
 "can open it by pressing %s."
-msgstr ""
+msgstr "군인 통계 창에서 보면 변화를 더 쉽게 알아볼 수 있습니다. %s 키를 누르면 열 수 있습니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:345
 msgid ""
@@ -778,54 +806,56 @@ msgid ""
 " to see the difference between the preference settings, but few enough to "
 "finish their training in the time we have."
 msgstr ""
+"또 두 건물 모두 군인 수를 4명으로 설정해 주십시오. 선호 설정에 따른 차이를 보기에 충분하면서도, 주어진 시간 안에 훈련을 마칠 수 "
+"있을 만큼 적은 수입니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:346
 msgid ""
 "Each training step needs more than half a minute, so you may want to "
 "increase the game speed too."
-msgstr ""
+msgstr "훈련 단계마다 30초 넘게 걸리니, 게임 속도를 높이는 것도 좋습니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:354
 msgid "Watch the training"
-msgstr ""
+msgstr "훈련 지켜보기"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:356
 msgid "Watch your soldiers getting trained"
-msgstr ""
+msgstr "군인들이 훈련받는 모습 지켜보기"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:357
 msgid ""
 "Open the windows of both the battle arena and the training camp, and select "
 "the soldiers tab in both."
-msgstr ""
+msgstr "전투 경기장과 훈련소의 창을 모두 열고, 두 창에서 각각 군인 탭을 선택하십시오."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:358
 msgid "Set the number of soldiers to four in both."
-msgstr ""
+msgstr "두 건물 모두 군인 수를 4명으로 설정하십시오."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:359
 msgid "Increase the game speed."
-msgstr ""
+msgstr "게임 속도를 높이십시오."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:360
 msgid "Open the Soldier Statistics window."
-msgstr ""
+msgstr "군인 통계 창을 여십시오."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:361
 msgid ""
 "Sit back and watch the little red dots accumulate and fully trained soldiers"
 " get replaced."
-msgstr ""
+msgstr "편안히 앉아서 작은 빨간 점이 쌓이고 훈련을 마친 군인이 교체되는 모습을 지켜보십시오."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:362
 msgid "Try to guess which soldier will be the next."
-msgstr ""
+msgstr "다음에는 어느 군인이 훈련받을지 맞혀 보십시오."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:363
 msgid ""
 "You can also experiment with sending some soldiers away to see who they will"
 " be replaced with."
-msgstr ""
+msgstr "군인 몇 명을 내보내서 누가 그 자리를 대신 채우는지 실험해 볼 수도 있습니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:364
 msgid ""
@@ -833,14 +863,16 @@ msgid ""
 "them away to have a good mix. Otherwise it will be harder to see the effect "
 "of the different preferences."
 msgstr ""
+"같은 강함의 군인이 세 명 있으면, 한두 명을 내보내서 골고루 섞이게 하십시오. 그렇지 않으면 선호 설정에 따른 차이를 알아보기가 더 "
+"어렵습니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:370
 msgid "Training preferences: Heroes"
-msgstr ""
+msgstr "훈련 선호: 영웅"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:372
 msgid "Strongest first"
-msgstr ""
+msgstr "가장 강한 군인 먼저"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:373
 msgid ""
@@ -849,6 +881,9 @@ msgid ""
 "will go through all training steps. All others will wait patiently until he "
 "reaches the highest level of the site and leaves."
 msgstr ""
+"가장 단순한 경우는 기본 설정, 즉 항상 가장 강한 군인을 훈련하는 것입니다. 시설에 물품이 모두 갖춰져 있고 모두 신병으로 "
+"시작한다면, 군인 한 명이 모든 훈련 단계를 거치게 됩니다. 다른 군인들은 그 군인이 시설의 최고 수준에 도달해 떠날 때까지 얌전히 "
+"기다립니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:374
 msgid ""
@@ -856,32 +891,34 @@ msgid ""
 "will see that the training of the strongest will always be finished first, "
 "then the next strongest and so on."
 msgstr ""
+"이 자습서에서는 부분적으로 훈련된 군인 몇 명으로 시작했습니다. 가장 강한 군인의 훈련이 항상 먼저 끝나고, 그다음으로 강한 군인, 또 "
+"그다음 순서로 진행되는 것을 볼 수 있습니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:381
 msgid "Training the strongest soldiers"
-msgstr ""
+msgstr "가장 강한 군인 훈련"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:383
 msgid "Watch the strongest soldiers getting trained first"
-msgstr ""
+msgstr "가장 강한 군인이 먼저 훈련받는 모습을 지켜보기"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:384
 msgid ""
 "Make sure the soldier preference is heroes in both the battle arena and the "
 "training camp."
-msgstr ""
+msgstr "전투 경기장과 훈련소 모두 군인 선호가 영웅으로 되어 있는지 확인하십시오."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:390
 msgid "Training preferences: Rookies"
-msgstr ""
+msgstr "훈련 선호: 신병"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:392
 msgid "It’s time for a change"
-msgstr ""
+msgstr "이제 바꿀 때입니다"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:393
 msgid "OK, that will be enough of the heroes setting. Now let’s see rookies."
-msgstr ""
+msgstr "좋습니다, 영웅 설정은 이 정도면 충분합니다. 이제 신병 설정을 살펴봅시다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:394
 msgid ""
@@ -892,6 +929,9 @@ msgid ""
 "waiting. This is not a very good use of all the costly equipment they needed"
 " for their training."
 msgstr ""
+"항상 가장 약한 군인을 훈련하면 건물 안의 모든 군인이 같은 수준으로 올라갑니다. 하지만 함정이 있습니다. 첫 번째 군인이 영웅이 되면 "
+"그 군인은 떠나고 새 신병이 들어옵니다. 새 신병이 도착하면 그 군인이 모든 훈련을 받게 되고, 마지막 단계만 남은 다른 군인들은 계속 "
+"기다려야 합니다. 훈련에 필요한 값비싼 장비를 잘 활용하는 방법이라고 하기는 어렵습니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:395
 msgid ""
@@ -900,33 +940,35 @@ msgid ""
 "rookies preference, you should regularly check your training sites and "
 "manage soldier replacement manually."
 msgstr ""
+"실제 게임에서는 물품이 이렇게 넉넉하게 공급되는 경우가 드물어서 보통 군인들의 수준이 더 다양하게 섞여 있겠지만, 그렇더라도 신병 "
+"선호를 쓸 때는 훈련 시설을 정기적으로 확인하고 군인 교체를 직접 관리하는 것이 좋습니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:402
 msgid "Training the weakest soldiers"
-msgstr ""
+msgstr "가장 약한 군인 훈련"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:404
 msgid "Watch the weakest soldiers getting trained first"
-msgstr ""
+msgstr "가장 약한 군인이 먼저 훈련받는 모습을 지켜보기"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:405
 msgid ""
 "Set the soldier preference of both the battle arena and the training camp to"
 " rookies."
-msgstr ""
+msgstr "전투 경기장과 훈련소 모두 군인 선호를 신병으로 설정하십시오."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:411
 msgid "Training preferences: No preference"
-msgstr ""
+msgstr "훈련 선호: 선호 없음"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:413
 msgid "... and the last one"
-msgstr ""
+msgstr "… 그리고 마지막"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:414
 msgid ""
 "Just a little more patience, please. Now we can switch to no preference."
-msgstr ""
+msgstr "조금만 더 참아 주십시오. 이제 선호 없음으로 바꿔 볼 수 있습니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:415
 msgid ""
@@ -936,6 +978,9 @@ msgid ""
 "candidates for the next training step. So if you start with all rookies, you"
 " won’t be able to tell the difference from the heroes setting."
 msgstr ""
+"앞서 말했듯이, 이 설정은 가능한 각 훈련 단계를 차례로 시도합니다. 물품이 넉넉하면 이 설정도 대개 한 군인을 모든 수준까지 "
+"훈련시키지만, 다음 훈련 단계의 후보가 여럿이면 언제든 다른 군인으로 바뀔 수 있습니다. 그래서 모두 신병으로 시작하면 영웅 설정과 "
+"차이를 알아볼 수 없습니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:416
 msgid ""
@@ -947,54 +992,58 @@ msgid ""
 "setting. Then, when a soldier finishes his training, any other soldier may "
 "get picked who is at level 0 of the first training category of the site."
 msgstr ""
+"신병 설정의 결과로 지금 훈련 시설에 있는 군인들은 아마 비슷한 수준일 것입니다. 그렇다면 설정을 바꾸기 전에 한 명을 내보내 신병으로 "
+"교체되게 하고, 설정을 바꾼 뒤에 또 한 명을 내보내 무작위 군인으로 교체되게 하는 것을 추천합니다. 이렇게 하면 수준이 서로 다른 "
+"군인들이 모여 이 설정을 더 잘 보여 줄 수 있습니다. 그러면 한 군인이 훈련을 마칠 때, 시설의 첫 번째 훈련 분야가 0 수준인 다른 "
+"군인 중 누구든 선택될 수 있습니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:423
 msgid "Training with no preference"
-msgstr ""
+msgstr "선호 없이 훈련"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:425
 msgid "Watch training with no preference"
-msgstr ""
+msgstr "선호 없이 훈련하는 모습을 지켜보기"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:426
 msgid ""
 "Set the soldier preference of both the battle arena and the training camp to"
 " “No preference”."
-msgstr ""
+msgstr "전투 경기장과 훈련소 모두 군인 선호를 “선호 없음”으로 설정하십시오."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:427
 msgid "Try to make sure that there is a varied mix of soldiers at both sites."
-msgstr ""
+msgstr "두 시설 모두에 다양한 군인이 섞여 있도록 해 보십시오."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:434
 msgid "Please watch the training sequence!"
-msgstr ""
+msgstr "훈련 순서를 지켜봐 주십시오!"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:442
 msgid "Please keep both training site windows open at the soldiers tabs!"
-msgstr ""
+msgstr "두 훈련 시설 창을 군인 탭에 맞춰 열어 두십시오!"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:445
 msgid ""
 "Please set both training site capacities to four! Otherwise you won’t be "
 "able to see the differences."
-msgstr ""
+msgstr "두 훈련 시설의 주둔 수를 모두 4로 설정하십시오! 그렇지 않으면 차이를 볼 수 없습니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:450
 msgid "Please set both training site preferences to heroes!"
-msgstr ""
+msgstr "두 훈련 시설의 선호를 모두 영웅으로 설정하십시오!"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:452
 msgid "Please set both training site preferences to rookies!"
-msgstr ""
+msgstr "두 훈련 시설의 선호를 모두 신병으로 설정하십시오!"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:454
 msgid "Please set both training site preferences to no preference!"
-msgstr ""
+msgstr "두 훈련 시설의 선호를 모두 선호 없음으로 설정하십시오!"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:466
 msgid "End of demonstration"
-msgstr ""
+msgstr "시연 끝"
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:467
 msgid ""
@@ -1002,6 +1051,7 @@ msgid ""
 "hope I helped you better understand the effect of the different training "
 "preference options."
 msgstr ""
+"기다려 주셔서 감사합니다. 이제 훈련 시설 창을 닫아도 됩니다. 여러 훈련 선호 옵션의 효과를 이해하는 데 도움이 되었기를 바랍니다."
 
 #: ../../../../data/campaigns/tutorial02_warfare.wmf/scripting/texts.lua:475
 msgid "Defeat your Enemy"

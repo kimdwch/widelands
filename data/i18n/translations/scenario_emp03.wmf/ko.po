@@ -136,7 +136,7 @@ msgstr "천 생산"
 msgid ""
 "Now build a sheep farm and use all the wheat to produce at least 50 bales of"
 " wool. Afterwards use the wool to weave cloth in order to build a ship."
-msgstr ""
+msgstr "이제 양 농장을 짓고 밀을 모두 써서 양털을 적어도 50묶음 생산하십시오. 그다음 양털로 옷감을 짜서 배를 지으십시오."
 
 #: ../../../../data/campaigns/emp03.wmf/scripting/texts.lua:118
 msgid "Build 2 ports on distant islands"
@@ -152,7 +152,7 @@ msgstr "두 개의 탐험 항구를 짓습니다"
 msgid ""
 "Explore the island in the south. Send an expedition from our port to build a"
 " port there. Afterwards, try to find some mining resources."
-msgstr ""
+msgstr "남쪽의 섬을 탐험하십시오. 우리 항구에서 탐험대를 보내 그곳에 항구를 지으십시오. 그다음 광물 자원을 찾아보십시오."
 
 #: ../../../../data/campaigns/emp03.wmf/scripting/texts.lua:123
 msgid ""
@@ -605,6 +605,8 @@ msgid ""
 "farm. The sheep farm itself needs wheat and water to work. So, let’s find a "
 "space for a big building and build a farm first."
 msgstr ""
+"자, 차근차근 생각해 봅시다. 옷감을 짜려면 양 농장에서 나오는 양털이 필요합니다. 양 농장이 돌아가려면 밀과 물이 필요하고요. 그러니 "
+"큰 건물을 지을 자리를 찾아 먼저 농장부터 지읍시다."
 
 #. TRANSLATORS: Amalea
 #: ../../../../data/campaigns/emp03.wmf/scripting/texts.lua:375

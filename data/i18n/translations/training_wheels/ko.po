@@ -50,7 +50,7 @@ msgstr "이제 우리는 건물과 깃발을 어디에 둘 수 있는지 알 수
 #: ../../../../data/scripting/training_wheels/building_spaces.lua:55
 #: ../../../../data/scripting/training_wheels/welcome.lua:26
 msgid "Click ‘OK’ to continue."
-msgstr ""
+msgstr "계속하려면 ‘확인’을 누르십시오."
 
 #. TRANSLATORS: The title of an in-game teaching objective
 #: ../../../../data/scripting/training_wheels/flags.lua:60
@@ -79,7 +79,7 @@ msgstr "이제 땅길에 더 많은 깃발을 세울 수 있는지 확인하십�
 
 #: ../../../../data/scripting/training_wheels/flags.lua:87
 msgid "Click ‘OK’ when you’re done."
-msgstr ""
+msgstr "다 했으면 ‘확인’을 누르십시오."
 
 #. TRANSLATORS: The title of an in-game teaching objective
 #: ../../../../data/scripting/training_wheels/init.lua:142
@@ -153,12 +153,12 @@ msgstr "땅길"
 #: ../../../../data/scripting/training_wheels/logs.lua:141
 #: ../../../../data/scripting/training_wheels/rocks.lua:144
 msgid "Click on the flag in front of the building to start placing a road."
-msgstr ""
+msgstr "건물 앞의 깃발을 클릭해 땅길 놓기를 시작하십시오."
 
 #: ../../../../data/scripting/training_wheels/logs.lua:152
 msgid ""
 "Click on the ‘Build road’ button, then and click on the indicated flag."
-msgstr ""
+msgstr "‘땅길 건설’ 버튼을 누른 다음, 표시된 깃발을 클릭하십시오."
 
 #: ../../../../data/scripting/training_wheels/logs.lua:164
 #: ../../../../data/scripting/training_wheels/rocks.lua:166
@@ -198,7 +198,7 @@ msgstr "이 창을 닫고 있음"
 msgid ""
 "You can open and close this window by clicking on the ‘Objectives’ button in"
 " the toolbar on the bottom of the screen."
-msgstr ""
+msgstr "화면 아래쪽 도구 모음의 ‘목표’ 버튼을 클릭해 이 창을 열고 닫을 수 있습니다."
 
 #: ../../../../data/scripting/training_wheels/objectives.lua:49
 msgid ""
@@ -245,6 +245,8 @@ msgid ""
 "the map to guide your road until you reach the flag in front of the target "
 "building."
 msgstr ""
+"‘땅길 건설’ 버튼을 누르십시오. 그런 다음 지도에 표시된 색깔 표식을 클릭해 목표 건물 앞의 깃발에 닿을 때까지 땅길을 이어 "
+"나가십시오."
 
 #: ../../../../data/scripting/training_wheels/rocks.lua:168
 msgid ""
@@ -265,4 +267,4 @@ msgstr "와이드랜드에 온 것을 환영합니다!"
 
 #: ../../../../data/scripting/training_wheels/welcome.lua:25
 msgid "Follow the arrows to learn how to play."
-msgstr "놀이 방법을 배우려면 화살표를 따르십시오."
+msgstr "게임 방법을 배우려면 화살표를 따르십시오."
